@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- 감사 연습용 가상 화면. "달빛화분"은 실제 서비스가 아니다. 결함은 일부러 넣었다. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>달빛화분 구독</title>
+<style>
+body { font: 16px/1.6 sans-serif; max-width: 40rem; margin: 2rem auto; color: #222; background: #fff; }
+.hint { color: #9a9a9a; }
+button { font: inherit; padding: .5rem 1rem; }
+</style>
+</head>
+<body>
+<h1>화분 구독 관리</h1>
+<p>다음 배송: 3월 4일</p>
+<p class="hint">배송 이틀 전까지 바꿀 수 있습니다.</p>
+<button id="skip">이번 달 건너뛰기</button>
+<button id="end">구독 끝내기</button>
+<p id="status" role="status"></p>
+<script>
+const status = document.querySelector("#status");
+document.querySelector("#skip").onclick = () => { status.textContent = "이번 달 배송을 건너뜁니다."; };
+document.querySelector("#end").onclick = () => { status.textContent = "처리되었습니다."; };
+</script>
+</body>
+</html>

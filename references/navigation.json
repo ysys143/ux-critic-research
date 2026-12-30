@@ -1,0 +1,10667 @@
+{
+ "ten-usability-heuristics": {
+  "outbound": [
+   "flat-design",
+   "minimize-cognitive-load",
+   "natural-mappings",
+   "recognition-and-recall",
+   "usability-heuristics-applied-video-games",
+   "usability-heuristics-complex-applications",
+   "usability-heuristics-virtual-reality",
+   "working-memory-external-memory"
+  ],
+  "inbound": [
+   "ai-paradigm",
+   "confirmation-dialog",
+   "consistency-and-standards",
+   "direct-manipulation",
+   "error-message-guidelines",
+   "error-prevention",
+   "flexibility-efficiency-heuristic",
+   "how-to-conduct-a-heuristic-evaluation",
+   "match-system-real-world",
+   "modes",
+   "pure-method",
+   "satisficing",
+   "slips",
+   "two-ux-gulfs-evaluation-execution",
+   "usability-heuristics-complex-applications",
+   "user-control-and-freedom",
+   "ux-expert-reviews",
+   "visibility-system-status"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "사용성",
+     "점검",
+     "휴리스틱",
+     "heuristic",
+     "evaluation"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "처리중 · 상태표시 · 응답"
+    ],
+    "keywords": [
+     "처리중",
+     "상태표시",
+     "응답",
+     "system",
+     "status"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "낯선용어 · 현실순서 · familiar"
+    ],
+    "keywords": [
+     "낯선용어",
+     "현실순서",
+     "familiar",
+     "language"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "실수 · 취소 · 탈출"
+    ],
+    "keywords": [
+     "실수",
+     "취소",
+     "탈출",
+     "undo",
+     "exit"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "다른표현 · 관례 · consistency"
+    ],
+    "keywords": [
+     "다른표현",
+     "관례",
+     "consistency",
+     "standards"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "오조작 · 방지 · 사전확인"
+    ],
+    "keywords": [
+     "오조작",
+     "방지",
+     "사전확인",
+     "prevent",
+     "mistakes"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "기억부담 · 선택지 · 노출"
+    ],
+    "keywords": [
+     "기억부담",
+     "선택지",
+     "노출",
+     "recognition",
+     "recall"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "반복작업 · 단축키 · 숙련자"
+    ],
+    "keywords": [
+     "반복작업",
+     "단축키",
+     "숙련자",
+     "accelerators",
+     "shortcuts"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "정보과잉 · 시선분산 · minimal"
+    ],
+    "keywords": [
+     "정보과잉",
+     "시선분산",
+     "minimal",
+     "design"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "오류원인 · 복구방법 · error"
+    ],
+    "keywords": [
+     "오류원인",
+     "복구방법",
+     "error",
+     "recovery"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "도움말 · 과업 · 안내"
+    ],
+    "keywords": [
+     "도움말",
+     "과업",
+     "안내",
+     "task",
+     "documentation"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 1,
+    "path": [
+     "점검표 · 포스터 · heuristic"
+    ],
+    "keywords": [
+     "점검표",
+     "포스터",
+     "heuristic",
+     "poster"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "점검표 · 포스터 · heuristic",
+     "원칙 · 유래 · 변천"
+    ],
+    "keywords": [
+     "원칙",
+     "유래",
+     "변천",
+     "heuristic",
+     "history"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 3,
+    "path": [
+     "점검표 · 포스터 · heuristic",
+     "전문도구 · 적용사례 · application",
+     "전문도구 · 적용사례 · application"
+    ],
+    "keywords": [
+     "전문도구",
+     "적용사례",
+     "application",
+     "examples"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 3,
+    "path": [
+     "점검표 · 포스터 · heuristic",
+     "전문도구 · 적용사례 · application",
+     "세부 · 지침 · 검토목록"
+    ],
+    "keywords": [
+     "세부",
+     "지침",
+     "검토목록",
+     "checklist",
+     "guidelines"
+    ]
+   },
+   {
+    "section": 16,
+    "level": 2,
+    "path": [
+     "점검표 · 포스터 · heuristic",
+     "연구근거 · 참고문헌 · heuristic"
+    ],
+    "keywords": [
+     "연구근거",
+     "참고문헌",
+     "heuristic",
+     "references"
+    ]
+   },
+   {
+    "section": 17,
+    "level": 2,
+    "path": [
+     "점검표 · 포스터 · heuristic",
+     "인용 · 출처표기 · citation"
+    ],
+    "keywords": [
+     "인용",
+     "출처표기",
+     "citation",
+     "attribution"
+    ]
+   }
+  ]
+ },
+ "usability-101-introduction-to-usability": {
+  "outbound": [
+   "accessibility-inclusivity-study-guide",
+   "ai-interviewers",
+   "ai-simulations-studies",
+   "calculating-roi-design-projects",
+   "comparison-tables",
+   "definition-ai-agent",
+   "definition-user-experience",
+   "democratize-user-research",
+   "digital-twins",
+   "eas-framework-simplify-forms",
+   "eval-ai-output",
+   "generative-ui",
+   "legibility-readability-comprehension",
+   "low-contrast",
+   "measure-learnability",
+   "measuring-perceived-usability",
+   "moderated-remote-usability-test",
+   "parallel-and-iterative-design",
+   "quant-vs-qual",
+   "remote-usability-tests",
+   "screening-participants",
+   "slips",
+   "success-rate-the-simplest-usability-metric",
+   "summary-quant-sample-sizes",
+   "synthetic-users",
+   "talking-to-users",
+   "task-scenarios-usability-testing",
+   "unmoderated-usability-testing",
+   "unmoderated-user-testing-tools",
+   "usability-roi-declining-but-still-strong",
+   "usability-testing-101",
+   "user-mistakes",
+   "which-ux-research-methods",
+   "why-you-only-need-to-test-with-5-users"
+  ],
+  "inbound": [
+   "confirmation-dialog",
+   "empty-state-interface-design",
+   "error-message-guidelines",
+   "progressive-disclosure",
+   "satisficing",
+   "usability-testing-101"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "사용성",
+     "정의",
+     "과업성공",
+     "usability",
+     "introduction"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "학습성 · 효율 · 기억"
+    ],
+    "keywords": [
+     "학습성",
+     "효율",
+     "기억",
+     "오류",
+     "만족도",
+     "learnability",
+     "satisfaction"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "누가 · 어디서 · 사용하는지"
+    ],
+    "keywords": [
+     "누가",
+     "어디서",
+     "사용하는지",
+     "context",
+     "users"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "필요기능 · 유용성 · utility"
+    ],
+    "keywords": [
+     "필요기능",
+     "유용성",
+     "utility",
+     "usefulness"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "경험범위 · 사용성차이 · experience"
+    ],
+    "keywords": [
+     "경험범위",
+     "사용성차이",
+     "experience",
+     "usability"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "사용포기 · 이탈 · abandonment"
+    ],
+    "keywords": [
+     "사용포기",
+     "이탈",
+     "abandonment",
+     "cost"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "대표사용자 · 직접관찰 · user"
+    ],
+    "keywords": [
+     "대표사용자",
+     "직접관찰",
+     "user",
+     "testing"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "대표사용자 · 직접관찰 · user"
+    ],
+    "keywords": [
+     "개발속도",
+     "반복검증",
+     "iterative",
+     "evaluation"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "정성 · 정량 · 성공률"
+    ],
+    "keywords": [
+     "정성",
+     "정량",
+     "성공률",
+     "usability",
+     "metrics"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "장소 · 원격검사 · remote"
+    ],
+    "keywords": [
+     "장소",
+     "원격검사",
+     "remote",
+     "testing"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "인공지능 · 사용성검증 · AI"
+    ],
+    "keywords": [
+     "인공지능",
+     "사용성검증",
+     "AI",
+     "usability"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 1,
+    "path": [
+     "인공지능 · 사용성검증 · AI"
+    ],
+    "keywords": [
+     "에이전트",
+     "수행과",
+     "사람차이",
+     "human",
+     "agent"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 1,
+    "path": [
+     "과업완료 · 쉬움 · task"
+    ],
+    "keywords": [
+     "과업완료",
+     "쉬움",
+     "task",
+     "success"
+    ]
+   }
+  ]
+ },
+ "how-to-conduct-a-heuristic-evaluation": {
+  "outbound": [
+   "aesthetic-minimalist-design",
+   "affinity-diagram",
+   "ecommerce-homepages-listing-pages",
+   "hamburger-menus",
+   "ten-usability-heuristics",
+   "usability-heuristics-applied-video-games",
+   "usability-heuristics-virtual-reality",
+   "usability-problems-found-by-heuristic-evaluation",
+   "usability-testing-101",
+   "voice-interfaces-assessing-the-potential"
+  ],
+  "inbound": [
+   "cognitive-walkthroughs",
+   "pure-method",
+   "ux-debt",
+   "ux-expert-reviews"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "전문가",
+     "평가",
+     "절차",
+     "heuristic",
+     "review"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "어떤원칙 · 선택 · 평가기준"
+    ],
+    "keywords": [
+     "어떤원칙",
+     "선택",
+     "평가기준",
+     "select",
+     "heuristics"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "평가시점 · 개발단계 · review"
+    ],
+    "keywords": [
+     "평가시점",
+     "개발단계",
+     "review",
+     "timing"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "평가자 · 인원 · 훈련",
+     "평가자 · 인원 · 훈련"
+    ],
+    "keywords": [
+     "평가자",
+     "인원",
+     "훈련",
+     "evaluator",
+     "training"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "평가자 · 인원 · 훈련",
+     "관찰기록 · 서식 · evaluation"
+    ],
+    "keywords": [
+     "관찰기록",
+     "서식",
+     "evaluation",
+     "worksheet"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "평가자 · 인원 · 훈련",
+     "화면범위 · 대상과업 · scope"
+    ],
+    "keywords": [
+     "화면범위",
+     "대상과업",
+     "scope",
+     "tasks"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "독립검토 · 의견영향 · independent"
+    ],
+    "keywords": [
+     "독립검토",
+     "의견영향",
+     "independent",
+     "inspection"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "독립검토 · 의견영향 · independent",
+     "제품익히기 · 첫순회 · familiarization"
+    ],
+    "keywords": [
+     "제품익히기",
+     "첫순회",
+     "familiarization",
+     "walkthrough"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 2,
+    "path": [
+     "독립검토 · 의견영향 · independent",
+     "문제찾기 · 위반근거 · identify"
+    ],
+    "keywords": [
+     "문제찾기",
+     "위반근거",
+     "identify",
+     "issues"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "독립검토 · 의견영향 · independent",
+     "문제찾기 · 위반근거 · identify"
+    ],
+    "keywords": [
+     "기억부담",
+     "사례",
+     "선택지",
+     "recognition",
+     "example"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "중복발견 · 합의 · 통합"
+    ],
+    "keywords": [
+     "중복발견",
+     "합의",
+     "통합",
+     "consolidate",
+     "findings"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 1,
+    "path": [
+     "예외조건 · 맥락 · tradeoffs"
+    ],
+    "keywords": [
+     "예외조건",
+     "맥락",
+     "tradeoffs",
+     "exceptions"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "예외조건 · 맥락 · tradeoffs",
+     "평가숙련 · 반복 · practice"
+    ],
+    "keywords": [
+     "평가숙련",
+     "반복",
+     "practice",
+     "evaluation"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 2,
+    "path": [
+     "예외조건 · 맥락 · tradeoffs",
+     "평가법 · 원전 · evaluation"
+    ],
+    "keywords": [
+     "평가법",
+     "원전",
+     "evaluation",
+     "references"
+    ]
+   }
+  ]
+ },
+ "how-to-rate-the-severity-of-usability-problems": {
+  "outbound": [],
+  "inbound": [
+   "pure-method",
+   "ux-debt",
+   "ux-expert-reviews"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "빈도",
+     "영향",
+     "지속성",
+     "우선순위",
+     "severity",
+     "frequency",
+     "impact",
+     "persistence"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "등급판정",
+     "출시차단",
+     "경미함",
+     "rating",
+     "catastrophe"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "평가중 · 심각도 · 산정난점"
+    ],
+    "keywords": [
+     "평가중",
+     "심각도",
+     "산정난점",
+     "severity",
+     "estimation"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "평가중 · 심각도 · 산정난점"
+    ],
+    "keywords": [
+     "단일평가자",
+     "편차",
+     "독립채점",
+     "evaluator",
+     "reliability"
+    ]
+   }
+  ]
+ },
+ "ux-expert-reviews": {
+  "outbound": [
+   "actionable-usability-findings",
+   "becoming-a-usability-professional",
+   "better-usability-tasks",
+   "design-critiques",
+   "designers-developers-doing-usability",
+   "false-consensus",
+   "feature-user-test",
+   "how-to-conduct-a-heuristic-evaluation",
+   "how-to-rate-the-severity-of-usability-problems",
+   "iterative-design",
+   "priming",
+   "slips",
+   "summary-of-usability-inspection-methods",
+   "ten-usability-heuristics",
+   "user-exposure-goals"
+  ],
+  "inbound": [
+   "cognitive-walkthroughs"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "전문가리뷰",
+     "사용성점검",
+     "expert",
+     "inspection"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "디자인리뷰 · 정의 · review"
+    ],
+    "keywords": [
+     "디자인리뷰",
+     "정의",
+     "review",
+     "method"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "디자인리뷰 · 정의 · review"
+    ],
+    "keywords": [
+     "시제품",
+     "단계별평가",
+     "design",
+     "stages"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "휴리스틱평가 · 차이 · expert"
+    ],
+    "keywords": [
+     "휴리스틱평가",
+     "차이",
+     "expert",
+     "heuristics"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "새로운시각 · 익숙함편향 · fresh"
+    ],
+    "keywords": [
+     "새로운시각",
+     "익숙함편향",
+     "fresh",
+     "perspective"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "새로운시각 · 익숙함편향 · fresh"
+    ],
+    "keywords": [
+     "업무지식",
+     "외부검토",
+     "domain",
+     "knowledge"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "강점 · 문제 · 개선제안"
+    ],
+    "keywords": [
+     "강점",
+     "문제",
+     "개선제안",
+     "review",
+     "components"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "강점 · 문제 · 개선제안"
+    ],
+    "keywords": [
+     "심각도",
+     "등급",
+     "우선순위",
+     "severity",
+     "ratings"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "사용자시험 · 비교 · testing"
+    ],
+    "keywords": [
+     "사용자시험",
+     "비교",
+     "testing",
+     "differences"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "검토시점 · 개발단계 · review"
+    ],
+    "keywords": [
+     "검토시점",
+     "개발단계",
+     "review",
+     "timing"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "전문가평가 · 가치 · inspection"
+    ],
+    "keywords": [
+     "전문가평가",
+     "가치",
+     "inspection",
+     "benefits"
+    ]
+   }
+  ]
+ },
+ "usability-testing-101": {
+  "outbound": [
+   "ai-interviewers",
+   "ai-work-study-guide",
+   "better-usability-tasks",
+   "competitive-usability-evaluations",
+   "discount-usability-20-years",
+   "eyetracking-setup",
+   "international-usability-testing",
+   "leading-questions",
+   "mental-models",
+   "moderated-remote-usability-test",
+   "observer-guidelines",
+   "parallel-and-iterative-design",
+   "priming",
+   "qual-usability-testing-study-guide",
+   "quant-vs-qual",
+   "recruiting-test-participants-for-usability-studies",
+   "remote-usability-testing-study-guide",
+   "remote-usability-tests",
+   "success-rate-the-simplest-usability-metric",
+   "the-myth-of-the-genius-designer",
+   "thinking-aloud-the-1-usability-tool",
+   "unmoderated-usability-testing",
+   "unmoderated-user-testing-tools",
+   "usability-101-introduction-to-usability",
+   "usability-checklist",
+   "ux-research-goals-to-scenarios",
+   "why-you-only-need-to-test-with-5-users"
+  ],
+  "inbound": [
+   "confirmation-bias-ux",
+   "how-to-conduct-a-heuristic-evaluation",
+   "mental-models",
+   "strategies-complex-application-design",
+   "usability-101-introduction-to-usability"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "관찰실험",
+     "사용성검사",
+     "usability",
+     "testing"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "연구목적 · 문제발견 · test"
+    ],
+    "keywords": [
+     "연구목적",
+     "문제발견",
+     "test",
+     "goals"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "참가자 · 진행자 · 과업"
+    ],
+    "keywords": [
+     "참가자",
+     "진행자",
+     "과업",
+     "study",
+     "elements"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "참가자 · 진행자 · 과업",
+     "진행자 · 개입 · 유도질문"
+    ],
+    "keywords": [
+     "진행자",
+     "개입",
+     "유도질문",
+     "facilitator",
+     "bias"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "참가자 · 진행자 · 과업",
+     "현실과업 · 시나리오 · realistic"
+    ],
+    "keywords": [
+     "현실과업",
+     "시나리오",
+     "realistic",
+     "tasks"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "참가자 · 진행자 · 과업",
+     "대상자 · 대표성 · participant"
+    ],
+    "keywords": [
+     "대상자",
+     "대표성",
+     "participant",
+     "recruitment"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "정성관찰 · 정량측정 · qualitative",
+     "정성관찰 · 정량측정 · qualitative"
+    ],
+    "keywords": [
+     "정성관찰",
+     "정량측정",
+     "qualitative",
+     "quantitative"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "정성관찰 · 정량측정 · qualitative",
+     "원격 · 대면 · 비교"
+    ],
+    "keywords": [
+     "원격",
+     "대면",
+     "비교",
+     "remote",
+     "inperson"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 2,
+    "path": [
+     "정성관찰 · 정량측정 · qualitative",
+     "인공지능 · 연구보조 · AI"
+    ],
+    "keywords": [
+     "인공지능",
+     "연구보조",
+     "AI",
+     "support"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "저비용 · 간이검사 · discount"
+    ],
+    "keywords": [
+     "저비용",
+     "간이검사",
+     "discount",
+     "testing"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "저비용 · 간이검사 · discount"
+    ],
+    "keywords": [
+     "조사투자",
+     "효과수익",
+     "research",
+     "ROI"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 1,
+    "path": [
+     "방법론 · 추가자료 · testing"
+    ],
+    "keywords": [
+     "방법론",
+     "추가자료",
+     "testing",
+     "resources"
+    ]
+   }
+  ]
+ },
+ "cognitive-walkthroughs": {
+  "outbound": [
+   "how-to-conduct-a-heuristic-evaluation",
+   "measure-learnability",
+   "mental-models",
+   "persona",
+   "pure-method",
+   "summary-of-usability-inspection-methods",
+   "ux-expert-reviews"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "첫사용",
+     "학습성검토",
+     "cognitive",
+     "walkthrough"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "인지적 · 점검 · 정의"
+    ],
+    "keywords": [
+     "인지적",
+     "점검",
+     "정의",
+     "learnability",
+     "inspection"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "인지적 · 점검 · 정의"
+    ],
+    "keywords": [
+     "단계별",
+     "질문",
+     "목표",
+     "행동",
+     "피드백",
+     "walkthrough",
+     "questions"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "과업예시 · 사용자설정 · example"
+    ],
+    "keywords": [
+     "과업예시",
+     "사용자설정",
+     "example",
+     "scenario"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "과업예시 · 사용자설정 · example"
+    ],
+    "keywords": [
+     "평가팀",
+     "논의",
+     "대안",
+     "group",
+     "discussion"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "과업예시 · 사용자설정 · example"
+    ],
+    "keywords": [
+     "다음단계",
+     "연속검토",
+     "action",
+     "sequence"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "평가법 · 변천 · history"
+    ],
+    "keywords": [
+     "평가법",
+     "변천",
+     "history",
+     "method"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "적용대상 · 초보과업 · task"
+    ],
+    "keywords": [
+     "적용대상",
+     "초보과업",
+     "task",
+     "suitability"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "점검시점 · 설계단계 · evaluation"
+    ],
+    "keywords": [
+     "점검시점",
+     "설계단계",
+     "evaluation",
+     "timing"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "휴리스틱비교 · 학습성판단 · heuristic"
+    ],
+    "keywords": [
+     "휴리스틱비교",
+     "학습성판단",
+     "heuristic",
+     "comparison"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "휴리스틱비교 · 학습성판단 · heuristic",
+     "학습장애 · 발견 · learning"
+    ],
+    "keywords": [
+     "학습장애",
+     "발견",
+     "learning",
+     "barriers"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "휴리스틱비교 · 학습성판단 · heuristic",
+     "인지적검토 · 원전 · walkthrough"
+    ],
+    "keywords": [
+     "인지적검토",
+     "원전",
+     "walkthrough",
+     "references"
+    ]
+   }
+  ]
+ },
+ "task-analysis": {
+  "outbound": [
+   "complex-application-design-framework",
+   "critical-incident-technique",
+   "customer-journey-mapping",
+   "diary-studies",
+   "false-consensus"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "과업분석",
+     "목표달성",
+     "task",
+     "analysis"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "하위단계",
+     "수행방법",
+     "subtasks",
+     "goals"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "정보수집 · 관찰인터뷰 · task"
+    ],
+    "keywords": [
+     "정보수집",
+     "관찰인터뷰",
+     "task",
+     "research"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "행동구조 · 단계분해 · task"
+    ],
+    "keywords": [
+     "행동구조",
+     "단계분해",
+     "task",
+     "decomposition"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "행동구조 · 단계분해 · task"
+    ],
+    "keywords": [
+     "사용자별",
+     "경로차이",
+     "alternative",
+     "paths"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "행동구조 · 단계분해 · task"
+    ],
+    "keywords": [
+     "소요시간",
+     "활동표본",
+     "activity",
+     "sampling"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "과업연구 · 정리 · task"
+    ],
+    "keywords": [
+     "과업연구",
+     "정리",
+     "task",
+     "study"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "분석방법 · 원전 · analysis"
+    ],
+    "keywords": [
+     "분석방법",
+     "원전",
+     "analysis",
+     "references"
+    ]
+   }
+  ]
+ },
+ "pure-method": {
+  "outbound": [
+   "analytics-user-experience",
+   "first-principles-interaction-design",
+   "how-to-conduct-a-heuristic-evaluation",
+   "how-to-rate-the-severity-of-usability-problems",
+   "minimize-cognitive-load",
+   "nps-ux",
+   "persona",
+   "putting-ab-testing-in-its-place",
+   "return-visits-not-bounce",
+   "risks-of-quantitative-studies",
+   "satisfaction-vs-performance-metrics",
+   "ten-usability-heuristics",
+   "usability-metrics",
+   "ux-prototype-hi-lo-fidelity",
+   "which-ux-research-methods"
+  ],
+  "inbound": [
+   "cognitive-walkthroughs"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "사용난이도",
+     "전문가정량평가",
+     "PURE",
+     "method"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "경영진 · 성과지표 · business"
+    ],
+    "keywords": [
+     "경영진",
+     "성과지표",
+     "business",
+     "metrics"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "경영진 · 성과지표 · business"
+    ],
+    "keywords": [
+     "전통적경험",
+     "측정한계",
+     "traditional",
+     "measures"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "태도 · 행동 · 전문가평가"
+    ],
+    "keywords": [
+     "태도",
+     "행동",
+     "전문가평가",
+     "attitudinal",
+     "behavioral"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "태도 · 행동 · 전문가평가"
+    ],
+    "keywords": [
+     "사용자측정",
+     "차이",
+     "expert",
+     "judgement"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "과업마찰 · 단계별점수 · friction"
+    ],
+    "keywords": [
+     "과업마찰",
+     "단계별점수",
+     "friction",
+     "score"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "과업마찰 · 단계별점수 · friction"
+    ],
+    "keywords": [
+     "색상등급",
+     "숫자해석",
+     "rating",
+     "colors"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "과업마찰 · 단계별점수 · friction"
+    ],
+    "keywords": [
+     "제품점수",
+     "합산난이도",
+     "aggregate",
+     "score"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "우선순위 · 경영영향 · business"
+    ],
+    "keywords": [
+     "우선순위",
+     "경영영향",
+     "business",
+     "impact"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "평가진행 · 절차 · evaluation"
+    ],
+    "keywords": [
+     "평가진행",
+     "절차",
+     "evaluation",
+     "steps"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "대상사용자 · 페르소나 · target"
+    ],
+    "keywords": [
+     "대상사용자",
+     "페르소나",
+     "target",
+     "users"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "핵심과업 · 선정 · fundamental"
+    ],
+    "keywords": [
+     "핵심과업",
+     "선정",
+     "fundamental",
+     "tasks"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "대표성공경로 · 선택 · happy"
+    ],
+    "keywords": [
+     "대표성공경로",
+     "선택",
+     "happy",
+     "paths"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "단계경계 · 행동단위 · step"
+    ],
+    "keywords": [
+     "단계경계",
+     "행동단위",
+     "step",
+     "boundaries"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "독립전문가 · 세명채점 · expert"
+    ],
+    "keywords": [
+     "독립전문가",
+     "세명채점",
+     "expert",
+     "raters"
+    ]
+   },
+   {
+    "section": 16,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "독립전문가 · 세명채점 · expert"
+    ],
+    "keywords": [
+     "개별점수",
+     "입력기록",
+     "individual",
+     "ratings"
+    ]
+   },
+   {
+    "section": 17,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "평가자간 · 일치도 · interrater"
+    ],
+    "keywords": [
+     "평가자간",
+     "일치도",
+     "interrater",
+     "reliability"
+    ]
+   },
+   {
+    "section": 18,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "점수합의 · 의견조율 · consensus"
+    ],
+    "keywords": [
+     "점수합의",
+     "의견조율",
+     "consensus",
+     "scoring"
+    ]
+   },
+   {
+    "section": 19,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "점수합계 · 녹황적 · 색상표시"
+    ],
+    "keywords": [
+     "점수합계",
+     "녹황적",
+     "색상표시",
+     "color",
+     "coding"
+    ]
+   },
+   {
+    "section": 20,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "정성기록 · 문제원인 · qualitative"
+    ],
+    "keywords": [
+     "정성기록",
+     "문제원인",
+     "qualitative",
+     "observations"
+    ]
+   },
+   {
+    "section": 21,
+    "level": 2,
+    "path": [
+     "평가진행 · 절차 · evaluation",
+     "제품간 · 비교 · 전후변화"
+    ],
+    "keywords": [
+     "제품간",
+     "비교",
+     "전후변화",
+     "score",
+     "comparison"
+    ]
+   },
+   {
+    "section": 22,
+    "level": 1,
+    "path": [
+     "평가타당도 · 신뢰도 · validity"
+    ],
+    "keywords": [
+     "평가타당도",
+     "신뢰도",
+     "validity",
+     "reliability"
+    ]
+   },
+   {
+    "section": 23,
+    "level": 1,
+    "path": [
+     "비용대비 · 평가효용 · method"
+    ],
+    "keywords": [
+     "비용대비",
+     "평가효용",
+     "method",
+     "benefits"
+    ]
+   }
+  ]
+ },
+ "actionable-usability-findings": {
+  "outbound": [],
+  "inbound": [
+   "ux-expert-reviews"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "실행가능한",
+     "발견사항",
+     "actionable",
+     "findings"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "구체적 · 관찰근거 · specific"
+    ],
+    "keywords": [
+     "구체적",
+     "관찰근거",
+     "specific",
+     "evidence"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "사용자탓 · 비난회피 · user"
+    ],
+    "keywords": [
+     "사용자탓",
+     "비난회피",
+     "user",
+     "blame"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "개별문제 · 공통원인 · broader"
+    ],
+    "keywords": [
+     "개별문제",
+     "공통원인",
+     "broader",
+     "pattern"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "해결방향 · 팀협업 · identify"
+    ],
+    "keywords": [
+     "해결방향",
+     "팀협업",
+     "identify",
+     "solutions"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "해결방향 · 팀협업 · identify"
+    ],
+    "keywords": [
+     "재설계",
+     "권고",
+     "개선안",
+     "redesign",
+     "recommendations"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "발견분류 · 순위 · 우선순위"
+    ],
+    "keywords": [
+     "발견분류",
+     "순위",
+     "우선순위",
+     "rank",
+     "findings"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "보고서 · 재사용 · 장기기록"
+    ],
+    "keywords": [
+     "보고서",
+     "재사용",
+     "장기기록",
+     "future",
+     "value"
+    ]
+   }
+  ]
+ },
+ "confirmation-bias-ux": {
+  "outbound": [
+   "diary-studies",
+   "no-validate-in-ux",
+   "paper-prototyping",
+   "priming",
+   "triangulation-better-research-results-using-multiple-ux-methods",
+   "usability-testing-101",
+   "user-interviews"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "확증편향",
+     "기존믿음",
+     "confirmation",
+     "bias"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "선택적정보",
+     "반례무시",
+     "selective",
+     "evidence"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "조사해석 · 가설편향 · research"
+    ],
+    "keywords": [
+     "조사해석",
+     "가설편향",
+     "research",
+     "bias"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "조사해석 · 가설편향 · research"
+    ],
+    "keywords": [
+     "유도질문",
+     "편향응답",
+     "leading",
+     "questions"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "편향예방 · 반대증거 · bias"
+    ],
+    "keywords": [
+     "편향예방",
+     "반대증거",
+     "bias",
+     "mitigation"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "편향예방 · 반대증거 · bias"
+    ],
+    "keywords": [
+     "가설검토",
+     "대안설명",
+     "competing",
+     "hypotheses"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "편향예방 · 반대증거 · bias"
+    ],
+    "keywords": [
+     "독립검토",
+     "새로운시각",
+     "fresh",
+     "eyes"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "편향결과 · 판단위험 · biased"
+    ],
+    "keywords": [
+     "편향결과",
+     "판단위험",
+     "biased",
+     "decisions"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "연구편향 · 참고문헌 · bias"
+    ],
+    "keywords": [
+     "연구편향",
+     "참고문헌",
+     "bias",
+     "references"
+    ]
+   }
+  ]
+ },
+ "synthetic-users": {
+  "outbound": [
+   "ai-powered-tools-limitations",
+   "attitudinal-behavioral",
+   "sycophancy-generative-ai-chatbots",
+   "tree-testing",
+   "ux-maturity-model",
+   "ux-without-user-research"
+  ],
+  "inbound": [
+   "usability-101-introduction-to-usability"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "가상참여자",
+     "합성사용자",
+     "synthetic",
+     "users"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "실제조사 · 대체한계 · real"
+    ],
+    "keywords": [
+     "실제조사",
+     "대체한계",
+     "real",
+     "research"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "생성인물 · 정의 · generated"
+    ],
+    "keywords": [
+     "생성인물",
+     "정의",
+     "generated",
+     "profiles"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "생성인물 · 정의 · generated",
+     "가상인터뷰 · 작동방식 · synthetic"
+    ],
+    "keywords": [
+     "가상인터뷰",
+     "작동방식",
+     "synthetic",
+     "interviews"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "비용절감 · 연구위험 · research"
+    ],
+    "keywords": [
+     "비용절감",
+     "연구위험",
+     "research",
+     "costs"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "비용절감 · 연구위험 · research",
+     "평가방법 · 비교조건 · evaluation"
+    ],
+    "keywords": [
+     "평가방법",
+     "비교조건",
+     "evaluation",
+     "setup"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "사전조사 · 문헌탐색 · desk"
+    ],
+    "keywords": [
+     "사전조사",
+     "문헌탐색",
+     "desk",
+     "research"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "사전조사 · 문헌탐색 · desk"
+    ],
+    "keywords": [
+     "초기탐색",
+     "가설작성",
+     "exploratory",
+     "uses"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "인공지능 · 연구한계 · synthetic"
+    ],
+    "keywords": [
+     "인공지능",
+     "연구한계",
+     "synthetic",
+     "limitations"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "인공지능 · 연구한계 · synthetic",
+     "비현실적 · 행동묘사 · unrealistic"
+    ],
+    "keywords": [
+     "비현실적",
+     "행동묘사",
+     "unrealistic",
+     "behavior"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "인공지능 · 연구한계 · synthetic",
+     "비현실적 · 행동묘사 · unrealistic"
+    ],
+    "keywords": [
+     "가상대화",
+     "답변비교",
+     "interview",
+     "example"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "인공지능 · 연구한계 · synthetic",
+     "비현실적 · 행동묘사 · unrealistic"
+    ],
+    "keywords": [
+     "기계응답",
+     "편향",
+     "사례",
+     "simulated",
+     "responses"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "인공지능 · 연구한계 · synthetic",
+     "욕구 · 가치 · 피상적동기"
+    ],
+    "keywords": [
+     "욕구",
+     "가치",
+     "피상적동기",
+     "shallow",
+     "needs"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 2,
+    "path": [
+     "인공지능 · 연구한계 · synthetic",
+     "꾸며낸경험 · 신뢰도 · imagined"
+    ],
+    "keywords": [
+     "꾸며낸경험",
+     "신뢰도",
+     "imagined",
+     "experience"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 2,
+    "path": [
+     "인공지능 · 연구한계 · synthetic",
+     "꾸며낸경험 · 신뢰도 · imagined"
+    ],
+    "keywords": [
+     "가상피드백",
+     "품질",
+     "신뢰",
+     "unreliable",
+     "feedback"
+    ]
+   },
+   {
+    "section": 16,
+    "level": 1,
+    "path": [
+     "합성결과 · 출처공개 · responsible"
+    ],
+    "keywords": [
+     "합성결과",
+     "출처공개",
+     "responsible",
+     "use"
+    ]
+   },
+   {
+    "section": 17,
+    "level": 1,
+    "path": [
+     "합성결과 · 출처공개 · responsible"
+    ],
+    "keywords": [
+     "온라인발화",
+     "행동차이",
+     "online",
+     "statements"
+    ]
+   },
+   {
+    "section": 18,
+    "level": 1,
+    "path": [
+     "조사없음 · 대안판단 · research"
+    ],
+    "keywords": [
+     "조사없음",
+     "대안판단",
+     "research",
+     "alternatives"
+    ]
+   },
+   {
+    "section": 19,
+    "level": 1,
+    "path": [
+     "실제사람 · 검증필요 · human"
+    ],
+    "keywords": [
+     "실제사람",
+     "검증필요",
+     "human",
+     "validation"
+    ]
+   },
+   {
+    "section": 20,
+    "level": 1,
+    "path": [
+     "합성연구 · 참고자료 · synthetic"
+    ],
+    "keywords": [
+     "합성연구",
+     "참고자료",
+     "synthetic",
+     "references"
+    ]
+   }
+  ]
+ },
+ "complex-application-design": {
+  "outbound": [
+   "complex-application-design-framework",
+   "forms-vs-applications",
+   "paradox-of-the-active-user",
+   "progressive-disclosure",
+   "satisficing",
+   "tooltip-guidelines",
+   "ui-accelerators",
+   "wizards",
+   "working-memory-external-memory"
+  ],
+  "inbound": [
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "복잡한 애플리케이션",
+     "설계 원칙",
+     "다양한 업무 흐름",
+     "complex applications",
+     "design guidelines",
+     "diverse workflows"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "복잡한 앱 정의 · 전문 사용자 · 비선형 작업"
+    ],
+    "keywords": [
+     "복잡한 앱 정의",
+     "전문 사용자",
+     "비선형 작업",
+     "complex app definition",
+     "expert users",
+     "large data sets"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "복잡한 앱 정의 · 전문 사용자 · 비선형 작업"
+    ],
+    "keywords": [
+     "실시간미리보기",
+     "즉시반영",
+     "즉각피드백",
+     "해보면서배우기",
+     "대시보드편집",
+     "live-preview",
+     "real-time-preview",
+     "immediate-feedback",
+     "learning-by-doing",
+     "dashboard-builder"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "비효율적 습관 · 툴팁 안내 · 단축 기능 학습"
+    ],
+    "keywords": [
+     "비효율적 습관",
+     "툴팁 안내",
+     "단축 기능 학습",
+     "satisficing",
+     "in-context help",
+     "accelerators"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "마법사 · 단계이동 · 스텝퍼"
+    ],
+    "keywords": [
+     "마법사",
+     "단계이동",
+     "스텝퍼",
+     "이전단계",
+     "비선형흐름",
+     "wizard",
+     "stepper",
+     "step-navigation",
+     "back-navigation",
+     "nonlinear-workflow"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "주석 · 메모 · 코멘트"
+    ],
+    "keywords": [
+     "주석",
+     "메모",
+     "코멘트",
+     "작업재개",
+     "작업기억",
+     "annotation",
+     "notes",
+     "comments",
+     "task-resumption",
+     "working-memory"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "내보내기 · 엑셀다운로드 · 이미지복사"
+    ],
+    "keywords": [
+     "내보내기",
+     "엑셀다운로드",
+     "이미지복사",
+     "도구전환",
+     "외부도구연동",
+     "export",
+     "Excel-export",
+     "copy-as-image",
+     "tool-switching",
+     "integration"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "화면 혼잡 · 단계적 공개 · 고급 설정 숨김"
+    ],
+    "keywords": [
+     "화면 혼잡",
+     "단계적 공개",
+     "고급 설정 숨김",
+     "clutter",
+     "staged disclosure",
+     "feature overload"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "보조 정보 · 호버 툴팁 · 대시보드 상세값"
+    ],
+    "keywords": [
+     "보조 정보",
+     "호버 툴팁",
+     "대시보드 상세값",
+     "secondary information",
+     "hover tooltip",
+     "context"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "중요 정보 강조 · 시각 탐색 · 불필요한 그래픽"
+    ],
+    "keywords": [
+     "중요 정보 강조",
+     "시각 탐색",
+     "불필요한 그래픽",
+     "visual salience",
+     "visual search",
+     "dashboard"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "8가지 원칙 · 실행하며 학습 · 작업 추적"
+    ],
+    "keywords": [
+     "8가지 원칙",
+     "실행하며 학습",
+     "작업 추적",
+     "eight guidelines",
+     "learning by doing",
+     "flexible pathways"
+    ]
+   }
+  ]
+ },
+ "complex-application-design-framework": {
+  "outbound": [
+   "eyetracking-setup",
+   "field-studies"
+  ],
+  "inbound": [
+   "complex-application-design",
+   "complex-apps-users",
+   "designing-for-waits-and-interruptions",
+   "empty-state-interface-design",
+   "strategies-complex-application-design",
+   "task-analysis",
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "복잡성 요인",
+     "5계층 프레임워크",
+     "사용자 조사",
+     "five-layer framework",
+     "complexity sources",
+     "user research"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "전문 분야 앱 · 일반 앱 · 비정형 목표"
+    ],
+    "keywords": [
+     "전문 분야 앱",
+     "일반 앱",
+     "비정형 목표",
+     "specialized domain",
+     "generalist application",
+     "unstructured goals"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "복잡성 5계층 · 통합 복잡성 · 조직 복잡성"
+    ],
+    "keywords": [
+     "복잡성 5계층",
+     "통합 복잡성",
+     "조직 복잡성",
+     "complexity layers",
+     "integration",
+     "institution"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "레거시통합 · 수동입력 · 데이터옮기기"
+    ],
+    "keywords": [
+     "레거시통합",
+     "수동입력",
+     "데이터옮기기",
+     "시스템전환",
+     "화면왕복",
+     "legacy-integration",
+     "manual-data-entry",
+     "data-silos",
+     "system-switching",
+     "swivel-chair"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "레거시통합 · 수동입력 · 데이터옮기기"
+    ],
+    "keywords": [
+     "레거시 통합",
+     "수작업",
+     "대기 시간",
+     "integrative complexity",
+     "legacy architecture",
+     "multiple systems"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "정보과부하 · 화면혼잡 · 데이터정렬"
+    ],
+    "keywords": [
+     "정보과부하",
+     "화면혼잡",
+     "데이터정렬",
+     "필터링",
+     "대시보드정돈",
+     "information-overload",
+     "clutter",
+     "data-sorting",
+     "filtering",
+     "dense-dashboard"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "정보과부하 · 화면혼잡 · 데이터정렬"
+    ],
+    "keywords": [
+     "대용량 데이터",
+     "분석 오류",
+     "신뢰 저하",
+     "information complexity",
+     "processing delay",
+     "error tracing"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "비선형 작업 · 항목 건너뛰기 · 다양한 목표"
+    ],
+    "keywords": [
+     "비선형 작업",
+     "항목 건너뛰기",
+     "다양한 목표",
+     "intention complexity",
+     "happy path",
+     "checklist flexibility"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "비선형 작업 · 항목 건너뛰기 · 다양한 목표"
+    ],
+    "keywords": [
+     "항목건너뛰기",
+     "유연한절차",
+     "비선형작업",
+     "순서변경",
+     "작업흐름",
+     "skip-steps",
+     "flexible-workflow",
+     "nonlinear-workflow",
+     "task-variation",
+     "happy-path"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "환경 복잡성 · 현장 조사 · 현장 테스트"
+    ],
+    "keywords": [
+     "환경 복잡성",
+     "현장 조사",
+     "현장 테스트",
+     "environmental complexity",
+     "contextual inquiry",
+     "in-situ testing"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "환경 복잡성 · 현장 조사 · 현장 테스트"
+    ],
+    "keywords": [
+     "현장테스트",
+     "장갑터치",
+     "사용환경",
+     "실사용검증",
+     "터치인식",
+     "field-testing",
+     "in-situ-evaluation",
+     "glove-friendly",
+     "touch-input",
+     "real-world-conditions"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 1,
+    "path": [
+     "조직 문화 · 기존 관행 · 내부 정치"
+    ],
+    "keywords": [
+     "조직 문화",
+     "기존 관행",
+     "내부 정치",
+     "institutional complexity",
+     "resistance to change",
+     "legacy"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 1,
+    "path": [
+     "조직 문화 · 기존 관행 · 내부 정치"
+    ],
+    "keywords": [
+     "신뢰 확보",
+     "전문가 협업",
+     "파트너 찾기",
+     "subject-matter experts",
+     "credibility",
+     "grassroots partnership"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 1,
+    "path": [
+     "공통 어휘 · 도메인 모델링 · 현장 관찰"
+    ],
+    "keywords": [
+     "공통 어휘",
+     "도메인 모델링",
+     "현장 관찰",
+     "shared vocabulary",
+     "domain modeling",
+     "field study"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 1,
+    "path": [
+     "참고 문헌 · 문제 해결 · 인터랙션 설계"
+    ],
+    "keywords": [
+     "참고 문헌",
+     "문제 해결",
+     "인터랙션 설계",
+     "Mirel 2004",
+     "complex problem solving",
+     "Morgan Kaufmann"
+    ]
+   }
+  ]
+ },
+ "strategies-complex-application-design": {
+  "outbound": [
+   "complex-application-design-framework",
+   "contextual-inquiry",
+   "design-thinking",
+   "draw-wireframe-even-if-you-cant-draw",
+   "how-to-get-stakeholders-to-sketch",
+   "journey-mapping-workshop",
+   "mental-models",
+   "research-methods-glossary",
+   "storyboards-visualize-ideas",
+   "testing-expert-users",
+   "usability-testing-101",
+   "ux-ideation",
+   "ux-prototype-hi-lo-fidelity"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "전문도구",
+     "연구설계",
+     "specialized",
+     "domains"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "디자인사고 · 생애주기 · design"
+    ],
+    "keywords": [
+     "디자인사고",
+     "생애주기",
+     "design",
+     "lifecycle"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "화면밖 · 업무이해 · work"
+    ],
+    "keywords": [
+     "화면밖",
+     "업무이해",
+     "work",
+     "research"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 3,
+    "path": [
+     "화면밖 · 업무이해 · work",
+     "제품독립 · 도메인학습 · domain",
+     "제품독립 · 도메인학습 · domain"
+    ],
+    "keywords": [
+     "제품독립",
+     "도메인학습",
+     "domain",
+     "study"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 3,
+    "path": [
+     "화면밖 · 업무이해 · work",
+     "제품독립 · 도메인학습 · domain",
+     "현장관찰 · 환경맥락 · contextual"
+    ],
+    "keywords": [
+     "현장관찰",
+     "환경맥락",
+     "contextual",
+     "inquiry"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 3,
+    "path": [
+     "화면밖 · 업무이해 · work",
+     "제품독립 · 도메인학습 · domain",
+     "복수방법 · 이해관계자 · mixed"
+    ],
+    "keywords": [
+     "복수방법",
+     "이해관계자",
+     "mixed",
+     "methods"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "아이디어 · 탐색 · 시제품"
+    ],
+    "keywords": [
+     "아이디어",
+     "탐색",
+     "시제품",
+     "exploration",
+     "prototyping"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 3,
+    "path": [
+     "아이디어 · 탐색 · 시제품",
+     "제약조건 · 실무가능성 · realistic",
+     "제약조건 · 실무가능성 · realistic"
+    ],
+    "keywords": [
+     "제약조건",
+     "실무가능성",
+     "realistic",
+     "constraints"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 3,
+    "path": [
+     "아이디어 · 탐색 · 시제품",
+     "제약조건 · 실무가능성 · realistic",
+     "시제품 · 충실도 · prototype"
+    ],
+    "keywords": [
+     "시제품",
+     "충실도",
+     "prototype",
+     "fidelity"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 3,
+    "path": [
+     "아이디어 · 탐색 · 시제품",
+     "제약조건 · 실무가능성 · realistic",
+     "전문가 · 공동설계 · expert"
+    ],
+    "keywords": [
+     "전문가",
+     "공동설계",
+     "expert",
+     "cocreation"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "현장검증 · 반복개선 · field"
+    ],
+    "keywords": [
+     "현장검증",
+     "반복개선",
+     "field",
+     "testing"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 3,
+    "path": [
+     "현장검증 · 반복개선 · field",
+     "평가법 · 조정 · adapted",
+     "평가법 · 조정 · adapted"
+    ],
+    "keywords": [
+     "평가법",
+     "조정",
+     "adapted",
+     "evaluation"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 3,
+    "path": [
+     "현장검증 · 반복개선 · field",
+     "평가법 · 조정 · adapted",
+     "실무자 · 지식도출 · practitioner"
+    ],
+    "keywords": [
+     "실무자",
+     "지식도출",
+     "practitioner",
+     "collaboration"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 3,
+    "path": [
+     "현장검증 · 반복개선 · field",
+     "평가법 · 조정 · adapted",
+     "전문가 · 모집난 · 예외"
+    ],
+    "keywords": [
+     "전문가",
+     "모집난",
+     "예외",
+     "recruiting",
+     "constraints"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 2,
+    "path": [
+     "현장검증 · 반복개선 · field",
+     "전문분야 · 방법선택 · domain"
+    ],
+    "keywords": [
+     "전문분야",
+     "방법선택",
+     "domain",
+     "adaptation"
+    ]
+   }
+  ]
+ },
+ "usability-heuristics-complex-applications": {
+  "outbound": [
+   "complex-application-design",
+   "complex-application-design-framework",
+   "consistency-and-standards",
+   "error-message-guidelines",
+   "flexibility-efficiency-heuristic",
+   "help-and-documentation",
+   "match-system-real-world",
+   "measure-learnability",
+   "natural-mappings",
+   "paradox-of-the-active-user",
+   "progress-indicators",
+   "progressive-disclosure",
+   "recognition-and-recall",
+   "response-times-3-important-limits",
+   "slips",
+   "ten-usability-heuristics",
+   "ui-accelerators",
+   "usability-heuristics-applied-video-games",
+   "usability-heuristics-virtual-reality",
+   "user-control-and-freedom",
+   "user-mistakes",
+   "visibility-system-status",
+   "working-memory-external-memory"
+  ],
+  "inbound": [
+   "ten-usability-heuristics"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "전문업무",
+     "휴리스틱적용",
+     "complex",
+     "heuristics"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "장기작업 · 상태표시 · operation"
+    ],
+    "keywords": [
+     "장기작업",
+     "상태표시",
+     "operation",
+     "status"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "장기작업 · 상태표시 · operation"
+    ],
+    "keywords": [
+     "불명확진행",
+     "남은시간",
+     "progress",
+     "feedback"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "현업용어 · 전문언어 · domain"
+    ],
+    "keywords": [
+     "현업용어",
+     "전문언어",
+     "domain",
+     "terminology"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "현업용어 · 전문언어 · domain"
+    ],
+    "keywords": [
+     "상담원",
+     "관리자",
+     "맥락",
+     "workflow",
+     "vocabulary"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "복잡조작 · 중단복구 · user"
+    ],
+    "keywords": [
+     "복잡조작",
+     "중단복구",
+     "user",
+     "control"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "도구간 · 일관성 · external"
+    ],
+    "keywords": [
+     "도구간",
+     "일관성",
+     "external",
+     "standards"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "도구간 · 일관성 · external"
+    ],
+    "keywords": [
+     "익숙한패턴",
+     "분석도구",
+     "familiar",
+     "conventions"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "비용큰실수 · 실행예방 · error"
+    ],
+    "keywords": [
+     "비용큰실수",
+     "실행예방",
+     "error",
+     "prevention"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "기억부담 · 맥락보존 · recognition"
+    ],
+    "keywords": [
+     "기억부담",
+     "맥락보존",
+     "recognition",
+     "recall"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "숙련자 · 반복작업 · accelerators"
+    ],
+    "keywords": [
+     "숙련자",
+     "반복작업",
+     "accelerators",
+     "efficiency"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 1,
+    "path": [
+     "필요정보 · 밀도조절 · minimal"
+    ],
+    "keywords": [
+     "필요정보",
+     "밀도조절",
+     "minimal",
+     "design"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 1,
+    "path": [
+     "필요정보 · 밀도조절 · minimal"
+    ],
+    "keywords": [
+     "중복아이콘",
+     "혼잡",
+     "redundant",
+     "icons"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 1,
+    "path": [
+     "오류원인 · 조치방법 · error"
+    ],
+    "keywords": [
+     "오류원인",
+     "조치방법",
+     "error",
+     "diagnosis"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 1,
+    "path": [
+     "오류원인 · 조치방법 · error"
+    ],
+    "keywords": [
+     "자력해결",
+     "불가",
+     "복구지원",
+     "troubleshooting",
+     "assistance"
+    ]
+   },
+   {
+    "section": 16,
+    "level": 1,
+    "path": [
+     "전문지식 · 도움말 · contextual"
+    ],
+    "keywords": [
+     "전문지식",
+     "도움말",
+     "contextual",
+     "documentation"
+    ]
+   },
+   {
+    "section": 17,
+    "level": 1,
+    "path": [
+     "복잡성 · 업무제약 · domain"
+    ],
+    "keywords": [
+     "복잡성",
+     "업무제약",
+     "domain",
+     "constraints"
+    ]
+   }
+  ]
+ },
+ "complex-apps-users": {
+  "outbound": [
+   "complex-application-design-framework",
+   "customization-personalization",
+   "error-messages-scoring-rubric",
+   "help-and-documentation",
+   "measure-learnability",
+   "onboarding-tutorials",
+   "power-law-learning",
+   "the-power-of-defaults",
+   "ui-accelerators",
+   "user-control-and-freedom",
+   "ux-roadmaps",
+   "writing-domain-experts"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "초보숙련",
+     "이분법",
+     "사용자유형",
+     "user",
+     "types"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "업무경험 · 제품숙련도 · domain"
+    ],
+    "keywords": [
+     "업무경험",
+     "제품숙련도",
+     "domain",
+     "expertise"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "장기사용 · 익숙한방식 · legacy"
+    ],
+    "keywords": [
+     "장기사용",
+     "익숙한방식",
+     "legacy",
+     "user"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "장기사용 · 익숙한방식 · legacy",
+     "변화저항 · 재학습 · migration"
+    ],
+    "keywords": [
+     "변화저항",
+     "재학습",
+     "migration",
+     "friction"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "장기사용 · 익숙한방식 · legacy",
+     "기존사용자 · 지원 · 전환"
+    ],
+    "keywords": [
+     "기존사용자",
+     "지원",
+     "전환",
+     "legacy",
+     "support"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "고숙련 · 전문가 · 능숙한조작"
+    ],
+    "keywords": [
+     "고숙련",
+     "전문가",
+     "능숙한조작",
+     "legend",
+     "expert"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "고숙련 · 전문가 · 능숙한조작",
+     "전문가 · 의존 · 위험"
+    ],
+    "keywords": [
+     "전문가",
+     "의존",
+     "위험",
+     "expert",
+     "dependency"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "고숙련 · 전문가 · 능숙한조작",
+     "숙련자 · 지원 · 활용"
+    ],
+    "keywords": [
+     "숙련자",
+     "지원",
+     "활용",
+     "expert",
+     "support"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "도메인전문가 · 새도구 · learner"
+    ],
+    "keywords": [
+     "도메인전문가",
+     "새도구",
+     "learner",
+     "onboarding"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "도메인전문가 · 새도구 · learner",
+     "학습자 · 과소평가 · learner"
+    ],
+    "keywords": [
+     "학습자",
+     "과소평가",
+     "learner",
+     "needs"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "도메인전문가 · 새도구 · learner",
+     "초기적응 · 학습지원 · learning"
+    ],
+    "keywords": [
+     "초기적응",
+     "학습지원",
+     "learning",
+     "assistance"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 1,
+    "path": [
+     "세유형 · 균형잡기 · balancing"
+    ],
+    "keywords": [
+     "세유형",
+     "균형잡기",
+     "balancing",
+     "personas"
+    ]
+   }
+  ]
+ },
+ "enterprise-usability": {
+  "outbound": [],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "조직단위",
+     "협업",
+     "사용성",
+     "enterprise",
+     "usability"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "업무인계 · 조직간 · 문제"
+    ],
+    "keywords": [
+     "업무인계",
+     "조직간",
+     "문제",
+     "organizational",
+     "workflow"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "업무인계 · 조직간 · 문제"
+    ],
+    "keywords": [
+     "복잡규칙",
+     "부서간",
+     "조율",
+     "business",
+     "rules"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "개인과 · 조직 · 평가범위"
+    ],
+    "keywords": [
+     "개인과",
+     "조직",
+     "평가범위",
+     "research",
+     "scope"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "개인과 · 조직 · 평가범위"
+    ],
+    "keywords": [
+     "고객협의",
+     "공동토론",
+     "customer",
+     "roundtables"
+    ]
+   }
+  ]
+ },
+ "forms-vs-applications": {
+  "outbound": [],
+  "inbound": [
+   "complex-application-design"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "긴 입력 양식",
+     "인트라넷",
+     "대화형 흐름",
+     "long form",
+     "web application",
+     "scrolling"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "입력양식",
+     "긴폼",
+     "다단계화",
+     "결제절차",
+     "업무화면",
+     "online-form",
+     "long-form",
+     "multistep-flow",
+     "web-application",
+     "form-redesign"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "비활성화 · 회색처리 · 조건부필드"
+    ],
+    "keywords": [
+     "비활성화",
+     "회색처리",
+     "조건부필드",
+     "배송지동일",
+     "주소입력",
+     "disabled-fields",
+     "gray-out",
+     "conditional-fields",
+     "same-as-shipping",
+     "checkout-form"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "비활성화 · 회색처리 · 조건부필드"
+    ],
+    "keywords": [
+     "양식 길이",
+     "질문 줄이기",
+     "전환율",
+     "form length",
+     "single page",
+     "conversion rate"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "단계 분할 · 집중 · 모듈화"
+    ],
+    "keywords": [
+     "단계 분할",
+     "집중",
+     "모듈화",
+     "multistep workflow",
+     "focus",
+     "ephemeral application"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "단계 분할 · 집중 · 모듈화"
+    ],
+    "keywords": [
+     "조건부 질문",
+     "화면 내 도움말",
+     "좁은 목록",
+     "conditional questions",
+     "in-context help",
+     "dropdown"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "단계 분할 · 집중 · 모듈화"
+    ],
+    "keywords": [
+     "입력확인",
+     "즉시피드백",
+     "거래처명표시",
+     "오입력방지",
+     "코드조회",
+     "inline-feedback",
+     "input-confirmation",
+     "vendor-lookup",
+     "typo-prevention",
+     "echo-back"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "시작안내 · 작업개요 · 온보딩"
+    ],
+    "keywords": [
+     "시작안내",
+     "작업개요",
+     "온보딩",
+     "진행절차",
+     "예상결과",
+     "overview",
+     "onboarding",
+     "getting-started",
+     "task-structure",
+     "expected-outcome"
+    ]
+   }
+  ]
+ },
+ "ux-debt": {
+  "outbound": [
+   "accessibility-is-not-enough",
+   "agile-development-and-usability",
+   "collaborating-stakeholders",
+   "does-user-annoyance-matter",
+   "front-end-style-guides",
+   "how-to-conduct-a-heuristic-evaluation",
+   "how-to-rate-the-severity-of-usability-problems",
+   "live-intercept-remote-test",
+   "microcontent-how-to-write-headlines-page-titles-and-subject-lines",
+   "nps-ux",
+   "omnichannel-consistency",
+   "prioritization-matrices",
+   "seamless-cross-channel",
+   "task-scenarios-usability-testing",
+   "top-10-ia-mistakes",
+   "ux-user-stories"
+  ],
+  "inbound": [
+   "consistency-and-standards"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "UX 부채",
+     "임시방편 누적",
+     "애자일 출시",
+     "UX debt",
+     "shortcuts",
+     "user trust"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "UX 부채 원인 · 늦은 수정 비용 · 사용자 이탈"
+    ],
+    "keywords": [
+     "UX 부채 원인",
+     "늦은 수정 비용",
+     "사용자 이탈",
+     "cost of fixing",
+     "skipped user testing",
+     "churn"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "UX 부채 원인 · 늦은 수정 비용 · 사용자 이탈"
+    ],
+    "keywords": [
+     "캐러셀",
+     "슬라이더",
+     "빈공간",
+     "관련상품",
+     "넘김버튼",
+     "carousel",
+     "slider",
+     "empty-space",
+     "related-products",
+     "arrow-navigation"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "UX 부채 원인 · 늦은 수정 비용 · 사용자 이탈"
+    ],
+    "keywords": [
+     "상품 캐러셀",
+     "부채 추적",
+     "출시 일정 절충",
+     "product carousel",
+     "track UX debt",
+     "time to market"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "색대비 · 저대비 · 가독성"
+    ],
+    "keywords": [
+     "색대비",
+     "저대비",
+     "가독성",
+     "웹접근성",
+     "저시력",
+     "color-contrast",
+     "low-contrast",
+     "legibility",
+     "WCAG",
+     "accessibility"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "색대비 · 저대비 · 가독성"
+    ],
+    "keywords": [
+     "낮은 명도 대비",
+     "UX 부채 찾기",
+     "사용자 피드백",
+     "low contrast text",
+     "identify UX debt",
+     "accessibility"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "색대비 · 저대비 · 가독성"
+    ],
+    "keywords": [
+     "수량 불일치",
+     "반품 환불 화면",
+     "신뢰 저하",
+     "inconsistent information",
+     "return refund",
+     "A/B test variation"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "색대비 · 저대비 · 가독성"
+    ],
+    "keywords": [
+     "UX부채",
+     "심각도",
+     "발생빈도",
+     "severity",
+     "frequency",
+     "journey"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "UX부채 · 추적 · 백로그"
+    ],
+    "keywords": [
+     "UX부채",
+     "추적",
+     "백로그",
+     "spreadsheet",
+     "backlog",
+     "tracking"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "UX부채 · 추적 · 백로그",
+     "기능우선순위 · 사용성개선 · 신규기능"
+    ],
+    "keywords": [
+     "기능우선순위",
+     "사용성개선",
+     "신규기능",
+     "백로그정렬",
+     "UX부채",
+     "feature-prioritization",
+     "usability-fix",
+     "new-feature",
+     "backlog",
+     "UX-debt"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "UX부채 · 추적 · 백로그",
+     "UX부채 · 우선순위매트릭스 · 산점도"
+    ],
+    "keywords": [
+     "UX부채",
+     "우선순위매트릭스",
+     "산점도",
+     "scatter-plot",
+     "effort",
+     "prioritization"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "UX부채 · 추적 · 백로그",
+     "UX부채 · 우선순위매트릭스 · 산점도"
+    ],
+    "keywords": [
+     "UX부채",
+     "기술부채",
+     "낮은우선순위",
+     "tech-debt",
+     "UX-debt",
+     "annoyances"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 1,
+    "path": [
+     "사용성부채상환 · 스프린트배분 · 스토리포인트"
+    ],
+    "keywords": [
+     "사용성부채상환",
+     "스프린트배분",
+     "스토리포인트",
+     "개선작업",
+     "정기정비",
+     "debt-paydown",
+     "sprint-planning",
+     "story-points",
+     "cleanup-work",
+     "capacity-allocation"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 1,
+    "path": [
+     "UX부채 · 사용자테스트 · 휴리스틱평가"
+    ],
+    "keywords": [
+     "UX부채",
+     "사용자테스트",
+     "휴리스틱평가",
+     "heuristic-review",
+     "user-testing",
+     "severity"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 2,
+    "path": [
+     "UX부채 · 사용자테스트 · 휴리스틱평가",
+     "기술부채 · 참고문헌 · 위키"
+    ],
+    "keywords": [
+     "기술부채",
+     "참고문헌",
+     "위키",
+     "technical-debt",
+     "reference",
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "simplicity-vs-choice": {
+  "outbound": [
+   "lazy-users"
+  ],
+  "inbound": [
+   "progressive-disclosure"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "선택과부하",
+     "판단비용",
+     "choice",
+     "overload"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "옵션증가 · 메뉴복잡 · feature"
+    ],
+    "keywords": [
+     "옵션증가",
+     "메뉴복잡",
+     "feature",
+     "creep"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "옵션증가 · 메뉴복잡 · feature"
+    ],
+    "keywords": [
+     "간단한일",
+     "설정부담",
+     "customization",
+     "friction"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "시장압력 · 기능절충 · feature"
+    ],
+    "keywords": [
+     "시장압력",
+     "기능절충",
+     "feature",
+     "tradeoff"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "정보처리 · 한계 · 단순화"
+    ],
+    "keywords": [
+     "정보처리",
+     "한계",
+     "단순화",
+     "cognitive",
+     "capacity"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "정보처리 · 한계 · 단순화"
+    ],
+    "keywords": [
+     "기다림",
+     "이탈",
+     "효율성",
+     "task",
+     "abandonment"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "저가치기능 · 제거 · simplicity"
+    ],
+    "keywords": [
+     "저가치기능",
+     "제거",
+     "simplicity",
+     "prioritization"
+    ]
+   }
+  ]
+ },
+ "the-power-of-defaults": {
+  "outbound": [
+   "microcontent-how-to-write-headlines-page-titles-and-subject-lines"
+  ],
+  "inbound": [
+   "complex-apps-users",
+   "confirmation-dialog",
+   "slips"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "기본값",
+     "수용",
+     "선두편향",
+     "defaults",
+     "ranking"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "첫결과 · 신뢰 · top"
+    ],
+    "keywords": [
+     "첫결과",
+     "신뢰",
+     "top",
+     "result"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "첫결과 · 신뢰 · top"
+    ],
+    "keywords": [
+     "순서효과",
+     "잘못된추천",
+     "position",
+     "bias"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "초기설정 · 유지 · 기본선택"
+    ],
+    "keywords": [
+     "초기설정",
+     "유지",
+     "기본선택",
+     "default",
+     "settings"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "초기설정 · 유지 · 기본선택",
+     "검색행동 · 연구자료 · search"
+    ],
+    "keywords": [
+     "검색행동",
+     "연구자료",
+     "search",
+     "references"
+    ]
+   }
+  ]
+ },
+ "satisficing": {
+  "outbound": [
+   "bridging-the-designer-user-gap",
+   "direct-vs-sequential-access",
+   "formatting-long-form-content",
+   "headings-pickup-lines",
+   "how-long-do-users-stay-on-web-pages",
+   "information-foraging",
+   "interaction-cost-definition",
+   "interaction-elasticity",
+   "inverted-pyramid",
+   "ten-usability-heuristics",
+   "usability-101-introduction-to-usability",
+   "user-control-and-freedom",
+   "ux-writing-study-guide"
+  ],
+  "inbound": [
+   "complex-application-design"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "다읽지않음",
+     "적당한선택",
+     "scanning",
+     "satisficing"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "최적화 · 선택노력 · decision"
+    ],
+    "keywords": [
+     "최적화",
+     "선택노력",
+     "decision",
+     "effort"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "탐색비용 · 충분한결과 · search"
+    ],
+    "keywords": [
+     "탐색비용",
+     "충분한결과",
+     "search",
+     "cost"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "앞부분 · 핵심어 · 훑어읽기"
+    ],
+    "keywords": [
+     "앞부분",
+     "핵심어",
+     "훑어읽기",
+     "writing",
+     "scanning"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "정렬 · 기준 · 최선후보"
+    ],
+    "keywords": [
+     "정렬",
+     "기준",
+     "최선후보",
+     "sorting",
+     "candidates"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "정렬 · 기준 · 최선후보"
+    ],
+    "keywords": [
+     "이미지검색",
+     "정렬사례",
+     "stock",
+     "ordering"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "첫선택 · 과업충족 · main"
+    ],
+    "keywords": [
+     "첫선택",
+     "과업충족",
+     "main",
+     "needs"
+    ]
+   }
+  ]
+ },
+ "paradox-of-the-active-user": {
+  "outbound": [
+   "personalization-is-over-rated"
+  ],
+  "inbound": [
+   "complex-application-design",
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "설명서",
+     "건너뛰기",
+     "바로시작",
+     "학습회피",
+     "active",
+     "user",
+     "paradox"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "능동사용자 · 연구원전 · learning"
+    ],
+    "keywords": [
+     "능동사용자",
+     "연구원전",
+     "learning",
+     "references"
+    ]
+   }
+  ]
+ },
+ "mental-models": {
+  "outbound": [
+   "accidental-overlay-dismissal",
+   "card-sorting-definition",
+   "childrens-websites-usability-issues",
+   "cognitive-mind-concept",
+   "consistency-and-standards",
+   "deceptive-patterns",
+   "employee-directory-search",
+   "fixing-information-architecture",
+   "form-design-placeholders",
+   "help-and-documentation",
+   "how-little-do-users-read",
+   "onboarding-tutorials",
+   "skeuomorphism",
+   "the-need-for-web-design-standards",
+   "thinking-aloud-the-1-usability-tool",
+   "usability-testing-101"
+  ],
+  "inbound": [
+   "ai-chatbots-discourage-error-checking",
+   "cognitive-walkthroughs",
+   "error-message-guidelines",
+   "flexibility-efficiency-heuristic",
+   "match-system-real-world",
+   "minimize-cognitive-load",
+   "slips",
+   "strategies-complex-application-design",
+   "two-ux-gulfs-evaluation-execution",
+   "usability-testing-101",
+   "user-mistakes",
+   "wizards"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "멘탈 모델",
+     "mental model",
+     "기대 불일치",
+     "expectation mismatch",
+     "새로운 디자인",
+     "novel design"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "멘탈 모델 · mental model · 결과 예측"
+    ],
+    "keywords": [
+     "멘탈 모델",
+     "mental model",
+     "결과 예측",
+     "prediction",
+     "과거 경험",
+     "past experience"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 2,
+    "path": [
+     "멘탈 모델 · mental model · 결과 예측",
+     "야콥의 법칙 · Jakob's law · 멘탈 모델"
+    ],
+    "keywords": [
+     "야콥의 법칙",
+     "Jakob's law",
+     "멘탈 모델",
+     "mental model",
+     "웹 관습",
+     "web convention"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "멘탈 모델 · mental model · 결과 예측",
+     "디자이너와 사용자의 격차 · designer-user gap · 개인차"
+    ],
+    "keywords": [
+     "디자이너와 사용자의 격차",
+     "designer-user gap",
+     "개인차",
+     "individual differences",
+     "사용 실수",
+     "user error"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "웹 패턴 · web pattern · 디자인 표준"
+    ],
+    "keywords": [
+     "웹 패턴",
+     "web pattern",
+     "디자인 표준",
+     "design standard",
+     "사용자 기대",
+     "user expectations"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "웹 패턴 · web pattern · 디자인 표준",
+     "자동추가 · 사전선택 · 다크패턴"
+    ],
+    "keywords": [
+     "자동추가",
+     "사전선택",
+     "다크패턴",
+     "장바구니",
+     "옵트아웃",
+     "preselection",
+     "sneaking",
+     "deceptive-pattern",
+     "shopping-cart",
+     "opt-out"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "웹 패턴 · web pattern · 디자인 표준",
+     "뒤로가기 · 오버레이 · 전체화면모달"
+    ],
+    "keywords": [
+     "뒤로가기",
+     "오버레이",
+     "전체화면모달",
+     "브라우저히스토리",
+     "예상동작",
+     "back-button",
+     "overlay",
+     "full-screen-modal",
+     "browser-history",
+     "user-expectation"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "웹 패턴 · web pattern · 디자인 표준",
+     "검색창중복 · 다중검색 · 검색범위"
+    ],
+    "keywords": [
+     "검색창중복",
+     "다중검색",
+     "검색범위",
+     "통합검색",
+     "검색결과없음",
+     "multiple-search-bars",
+     "scoped-search",
+     "universal-search",
+     "search-scope",
+     "no-results"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "멘탈 모델 관성 · mental model inertia · 새 조작 방식"
+    ],
+    "keywords": [
+     "멘탈 모델 관성",
+     "mental model inertia",
+     "새 조작 방식",
+     "new interaction",
+     "스큐어모피즘",
+     "skeuomorphism"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "멘탈 모델 관성 · mental model inertia · 새 조작 방식"
+    ],
+    "keywords": [
+     "어린이 앱",
+     "children's app",
+     "스큐어모피즘",
+     "skeuomorphism",
+     "지도 은유",
+     "map metaphor"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "정보구조 · 메뉴배치 · 카드소팅"
+    ],
+    "keywords": [
+     "정보구조",
+     "메뉴배치",
+     "카드소팅",
+     "멘탈모델불일치",
+     "탐색개선",
+     "information-architecture",
+     "card-sorting",
+     "mental-model-mismatch",
+     "findability",
+     "navigation-design"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 1,
+    "path": [
+     "정보구조 · 메뉴배치 · 카드소팅"
+    ],
+    "keywords": [
+     "소리 내어 생각하기",
+     "think-aloud",
+     "사용자 테스트",
+     "user testing",
+     "멘탈 모델",
+     "mental model"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "정보구조 · 메뉴배치 · 카드소팅",
+     "멘탈 모델 · mental model · 사용자 기대"
+    ],
+    "keywords": [
+     "멘탈 모델",
+     "mental model",
+     "사용자 기대",
+     "user expectations",
+     "의사 결정",
+     "decision making"
+    ]
+   }
+  ]
+ },
+ "two-ux-gulfs-evaluation-execution": {
+  "outbound": [
+   "direct-manipulation",
+   "flat-design",
+   "indicators-validations-notifications",
+   "mental-models",
+   "ten-usability-heuristics"
+  ],
+  "inbound": [
+   "visibility-system-status"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "토글 스위치 혼동",
+     "블루투스 연결",
+     "시스템 상태",
+     "toggle label",
+     "Bluetooth switch",
+     "system status"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "상태 라벨",
+     "꺼짐 표시",
+     "스위치 혼란",
+     "status label",
+     "control switch",
+     "visibility of status"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "평가의 간극 · 실행의 간극 · 상태 파악"
+    ],
+    "keywords": [
+     "평가의 간극",
+     "실행의 간극",
+     "상태 파악",
+     "gulf of evaluation",
+     "gulf of execution",
+     "feedback cycle"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "평가의 간극 · 실행의 간극 · 상태 파악"
+    ],
+    "keywords": [
+     "평가간극",
+     "상태해석",
+     "시스템상태",
+     "gulf-of-evaluation",
+     "state-interpretation",
+     "system-status",
+     "토글헷갈림",
+     "온오프표시",
+     "스위치라벨",
+     "toggle-switch",
+     "on-off-label",
+     "status-visibility"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "실행간극 · 클릭단서 · 링크식별"
+    ],
+    "keywords": [
+     "실행간극",
+     "클릭단서",
+     "링크식별",
+     "gulf-of-execution",
+     "clickability",
+     "signifier",
+     "플랫디자인",
+     "링크안보임",
+     "버튼구분",
+     "flat-design",
+     "link-affordance",
+     "weak-signifier"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "정신 모형 · 익숙한 디자인 · 켜짐 꺼짐 구분"
+    ],
+    "keywords": [
+     "정신 모형",
+     "익숙한 디자인",
+     "켜짐 꺼짐 구분",
+     "mental model",
+     "familiar pattern",
+     "on off switch"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "정신 모형 · 익숙한 디자인 · 켜짐 꺼짐 구분"
+    ],
+    "keywords": [
+     "체크박스",
+     "선택상태",
+     "컨트롤선택",
+     "checkbox",
+     "selection-state",
+     "control-choice",
+     "설정화면",
+     "토글대체",
+     "옵션활성화",
+     "settings-menu",
+     "toggle-alternative",
+     "enable-option"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "정신 모형 · 익숙한 디자인 · 켜짐 꺼짐 구분"
+    ],
+    "keywords": [
+     "체크박스",
+     "토글 비교",
+     "설정 상태 확인",
+     "checkbox",
+     "toggle",
+     "current state"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "원인진단 · 하위작업분해 · 상호작용분석"
+    ],
+    "keywords": [
+     "원인진단",
+     "하위작업분해",
+     "상호작용분석",
+     "root-cause-diagnosis",
+     "subtask-breakdown",
+     "interaction-analysis",
+     "사용성문제분석",
+     "가시성해석구분",
+     "개선안도출",
+     "usability-debugging",
+     "visibility-vs-interpretation",
+     "solution-brainstorming"
+    ]
+   }
+  ]
+ },
+ "match-system-real-world": {
+  "outbound": [
+   "about-us-information-on-websites",
+   "false-consensus",
+   "flat-design-best-practices",
+   "mental-models",
+   "plain-language-experts",
+   "scrolling-and-scrollbars",
+   "ten-usability-heuristics",
+   "user-centric-language",
+   "web-writing-use-search-keywords"
+  ],
+  "inbound": [
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "익숙한표현",
+     "현실대응",
+     "real",
+     "world"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "전문용어 · 이해 · 사용자언어"
+    ],
+    "keywords": [
+     "전문용어",
+     "이해",
+     "사용자언어",
+     "familiar",
+     "vocabulary"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "전문용어 · 이해 · 사용자언어"
+    ],
+    "keywords": [
+     "회사소개",
+     "모호한문구",
+     "jargon",
+     "clarity"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "실물은유 · 학습전이 · skeuomorphic"
+    ],
+    "keywords": [
+     "실물은유",
+     "학습전이",
+     "skeuomorphic",
+     "metaphor"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "실물은유 · 학습전이 · skeuomorphic"
+    ],
+    "keywords": [
+     "모양",
+     "조작단서",
+     "시각유추",
+     "physical",
+     "cues"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "실물은유 · 학습전이 · skeuomorphic"
+    ],
+    "keywords": [
+     "기대방향",
+     "자연스런배치",
+     "natural",
+     "mapping"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "실물은유 · 학습전이 · skeuomorphic",
+     "대상사용자 · 관점 · 관례"
+    ],
+    "keywords": [
+     "대상사용자",
+     "관점",
+     "관례",
+     "mental",
+     "model"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "실물은유 · 학습전이 · skeuomorphic",
+     "은유 · 연구출처 · metaphor"
+    ],
+    "keywords": [
+     "은유",
+     "연구출처",
+     "metaphor",
+     "references"
+    ]
+   }
+  ]
+ },
+ "consistency-and-standards": {
+  "outbound": [
+   "breaking-web-conventions",
+   "cart-feedback",
+   "contextual-menus",
+   "date-input",
+   "design-critiques",
+   "do-interface-standards-stifle-design-creativity",
+   "ecommerce-product-pages",
+   "hamburger-menus",
+   "homepage-links",
+   "icon-usability",
+   "ideologies-of-web-design",
+   "indicators-validations-notifications",
+   "logo-placement-brand-recall",
+   "magnifying-glass-icon",
+   "measure-learnability",
+   "menu-design",
+   "modal-nonmodal-dialog",
+   "power-law-learning",
+   "ten-usability-heuristics",
+   "utility-navigation",
+   "ux-debt",
+   "wishlist-or-cart"
+  ],
+  "inbound": [
+   "mental-models",
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "같은기능",
+     "다른표현",
+     "consistency",
+     "standards"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "통일범위 · 관례수준 · consistency"
+    ],
+    "keywords": [
+     "통일범위",
+     "관례수준",
+     "consistency",
+     "continuum"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 2,
+    "path": [
+     "통일범위 · 관례수준 · consistency",
+     "제품내 · 동일동작 · internal"
+    ],
+    "keywords": [
+     "제품내",
+     "동일동작",
+     "internal",
+     "consistency"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "통일범위 · 관례수준 · consistency",
+     "제품내 · 동일동작 · internal"
+    ],
+    "keywords": [
+     "상황메뉴",
+     "반복사용",
+     "contextual",
+     "menus"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "통일범위 · 관례수준 · consistency",
+     "타제품 · 학습전이 · external"
+    ],
+    "keywords": [
+     "타제품",
+     "학습전이",
+     "external",
+     "conventions"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "통일대상 · 설계층 · design"
+    ],
+    "keywords": [
+     "통일대상",
+     "설계층",
+     "design",
+     "layers"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "통일대상 · 설계층 · design",
+     "아이콘 · 기호 · 통일"
+    ],
+    "keywords": [
+     "아이콘",
+     "기호",
+     "통일",
+     "visual",
+     "symbols"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "통일대상 · 설계층 · design",
+     "버튼 · 위치 · 통일"
+    ],
+    "keywords": [
+     "버튼",
+     "위치",
+     "통일",
+     "layout",
+     "placement"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 2,
+    "path": [
+     "통일대상 · 설계층 · design",
+     "날짜 · 입력형식 · 혼동"
+    ],
+    "keywords": [
+     "날짜",
+     "입력형식",
+     "혼동",
+     "input",
+     "format"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "통일대상 · 설계층 · design",
+     "채널별 · 안내문구 · content"
+    ],
+    "keywords": [
+     "채널별",
+     "안내문구",
+     "content",
+     "channels"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "일관성 · 도입효과 · consistency"
+    ],
+    "keywords": [
+     "일관성",
+     "도입효과",
+     "consistency",
+     "benefits"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "일관성 · 도입효과 · consistency",
+     "예상과다른동작 · user · expectations"
+    ],
+    "keywords": [
+     "예상과다른동작",
+     "user",
+     "expectations"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "일관성 · 도입효과 · consistency",
+     "새화면 · 재학습 · learning"
+    ],
+    "keywords": [
+     "새화면",
+     "재학습",
+     "learning",
+     "transfer"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 1,
+    "path": [
+     "팀간 · 규칙관리 · maintain"
+    ],
+    "keywords": [
+     "팀간",
+     "규칙관리",
+     "maintain",
+     "consistency"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 1,
+    "path": [
+     "표준예외 · 차별화 · breaking"
+    ],
+    "keywords": [
+     "표준예외",
+     "차별화",
+     "breaking",
+     "conventions"
+    ]
+   }
+  ]
+ },
+ "information-scent": {
+  "outbound": [
+   "banner-blindness-old-and-new-findings",
+   "brand-experience-ux",
+   "brand-intention-interpretation",
+   "fight-right-rail-blindness",
+   "information-foraging",
+   "information-foraging-leave-site",
+   "learn-more-links",
+   "link-promise",
+   "perceived-value",
+   "user-centric-language",
+   "vanity-metrics"
+  ],
+  "inbound": [
+   "f-shaped-pattern-reading-web-content"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "정보 향기",
+     "information scent",
+     "링크 선택",
+     "link choice",
+     "탐색",
+     "navigation"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "정보 향기 · information scent · 정보 탐색"
+    ],
+    "keywords": [
+     "정보 향기",
+     "information scent",
+     "정보 탐색",
+     "information foraging",
+     "관련성 추정",
+     "perceived relevance"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "정보 향기 · information scent · 정보 탐색"
+    ],
+    "keywords": [
+     "예상 가치",
+     "estimated value",
+     "실제 가치",
+     "true value",
+     "검색 결과",
+     "search results"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "정보 향기 · information scent · 링크 표현"
+    ],
+    "keywords": [
+     "정보 향기",
+     "information scent",
+     "링크 표현",
+     "link representation",
+     "브랜드 인식",
+     "brand perception"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 3,
+    "path": [
+     "정보 향기 · information scent · 링크 표현",
+     "링크라벨 · 메뉴명 · 전문용어",
+     "링크라벨 · 메뉴명 · 전문용어"
+    ],
+    "keywords": [
+     "링크라벨",
+     "메뉴명",
+     "전문용어",
+     "브랜드용어",
+     "정보냄새",
+     "link-label",
+     "navigation-label",
+     "jargon",
+     "branded-terms",
+     "information-scent"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 3,
+    "path": [
+     "정보 향기 · information scent · 링크 표현",
+     "링크라벨 · 메뉴명 · 전문용어",
+     "링크라벨 · 메뉴명 · 전문용어"
+    ],
+    "keywords": [
+     "더보기",
+     "learn more",
+     "링크 라벨",
+     "link label",
+     "모호한 문구",
+     "vague wording"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 3,
+    "path": [
+     "정보 향기 · information scent · 링크 표현",
+     "링크라벨 · 메뉴명 · 전문용어",
+     "카테고리이미지 · 썸네일 · 대표이미지"
+    ],
+    "keywords": [
+     "카테고리이미지",
+     "썸네일",
+     "대표이미지",
+     "전형성",
+     "분류아이콘",
+     "category-image",
+     "thumbnail",
+     "representative-image",
+     "prototypicality",
+     "visual-cue"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 3,
+    "path": [
+     "정보 향기 · information scent · 링크 표현",
+     "링크라벨 · 메뉴명 · 전문용어",
+     "카테고리이미지 · 썸네일 · 대표이미지"
+    ],
+    "keywords": [
+     "카테고리 사진",
+     "category image",
+     "대표 이미지",
+     "representative image",
+     "정보 향기",
+     "information scent"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 3,
+    "path": [
+     "정보 향기 · information scent · 링크 표현",
+     "링크라벨 · 메뉴명 · 전문용어",
+     "모바일 · mobile · 주변 맥락"
+    ],
+    "keywords": [
+     "모바일",
+     "mobile",
+     "주변 맥락",
+     "page context",
+     "구체적인 라벨",
+     "specific label"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 3,
+    "path": [
+     "정보 향기 · information scent · 링크 표현",
+     "링크라벨 · 메뉴명 · 전문용어",
+     "모바일 · mobile · 주변 맥락"
+    ],
+    "keywords": [
+     "랜딩페이지",
+     "첫화면",
+     "이탈률",
+     "맥락부족",
+     "스크롤유도",
+     "landing-page",
+     "above-the-fold",
+     "bounce-rate",
+     "insufficient-context",
+     "first-screen"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "정보 향기 · information scent · 링크 표현",
+     "초보 사용자 · novice user · 사전 지식"
+    ],
+    "keywords": [
+     "초보 사용자",
+     "novice user",
+     "사전 지식",
+     "prior knowledge",
+     "브랜드 친숙도",
+     "brand familiarity"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "정보 향기 · information scent · 링크 표현",
+     "초보 사용자 · novice user · 사전 지식"
+    ],
+    "keywords": [
+     "공통 데이터셋",
+     "Common Data Set",
+     "대학 웹사이트",
+     "university website",
+     "정보 위치",
+     "information placement"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 1,
+    "path": [
+     "사용자 리뷰 · user review · 추천"
+    ],
+    "keywords": [
+     "사용자 리뷰",
+     "user review",
+     "추천",
+     "recommendation",
+     "사회적 탐색",
+     "social foraging"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 1,
+    "path": [
+     "낚시제목 · 클릭베이트 · 과장헤드라인"
+    ],
+    "keywords": [
+     "낚시제목",
+     "클릭베이트",
+     "과장헤드라인",
+     "신뢰하락",
+     "허영지표",
+     "clickbait",
+     "misleading-headline",
+     "user-trust",
+     "vanity-metrics",
+     "link-promise"
+    ]
+   }
+  ]
+ },
+ "minimize-cognitive-load": {
+  "outbound": [
+   "mental-models",
+   "navigation-cognitive-strain",
+   "short-term-memory-and-web-usability",
+   "website-response-times"
+  ],
+  "inbound": [
+   "designing-for-waits-and-interruptions",
+   "error-message-guidelines",
+   "interaction-cost-definition",
+   "pure-method",
+   "serial-task-switching",
+   "slips",
+   "ten-usability-heuristics",
+   "working-memory-external-memory"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "인지 부하",
+     "cognitive load",
+     "작업 기억",
+     "working memory",
+     "정보 과부하",
+     "information overload"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "외재적인지부하",
+     "불필요한처리",
+     "정신적부담",
+     "extraneous-cognitive-load",
+     "unnecessary-processing",
+     "mental-overhead",
+     "글꼴남용",
+     "타이포그래피정리",
+     "화면군더더기",
+     "font-clutter",
+     "visual-noise",
+     "style-consistency"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "작업덜어주기 · 기억부담 · 결정부담"
+    ],
+    "keywords": [
+     "작업덜어주기",
+     "기억부담",
+     "결정부담",
+     "task-offloading",
+     "memory-burden",
+     "decision-effort",
+     "입력값재표시",
+     "스마트기본값",
+     "그림으로대체",
+     "smart-default",
+     "redisplay-input",
+     "reduce-typing"
+    ]
+   }
+  ]
+ },
+ "recognition-and-recall": {
+  "outbound": [
+   "direct-manipulation",
+   "menu-design",
+   "mobile-tutorials",
+   "onboarding-tutorials",
+   "open-ended-questions",
+   "progressive-disclosure"
+  ],
+  "inbound": [
+   "chunking",
+   "direct-manipulation",
+   "slips",
+   "ten-usability-heuristics",
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "기억대신",
+     "노출",
+     "recognition",
+     "recall"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "인출방식 · 단서 · 재인"
+    ],
+    "keywords": [
+     "인출방식",
+     "단서",
+     "재인",
+     "retrieval",
+     "cues"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "기억활성화 · 연상망 · memory"
+    ],
+    "keywords": [
+     "기억활성화",
+     "연상망",
+     "memory",
+     "activation"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "기억활성화 · 연상망 · memory",
+     "반복학습 · 연습효과 · practice"
+    ],
+    "keywords": [
+     "반복학습",
+     "연습효과",
+     "practice",
+     "frequency"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "기억활성화 · 연상망 · memory",
+     "최근사용 · 기억 · recent"
+    ],
+    "keywords": [
+     "최근사용",
+     "기억",
+     "recent",
+     "exposure"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "기억활성화 · 연상망 · memory",
+     "맥락의존 · 상황단서 · context"
+    ],
+    "keywords": [
+     "맥락의존",
+     "상황단서",
+     "context",
+     "cues"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "기억활성화 · 연상망 · memory",
+     "맥락의존 · 상황단서 · context"
+    ],
+    "keywords": [
+     "기억인지",
+     "학습",
+     "memory",
+     "training"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "떠올리기 · 알아보기 · retrieval"
+    ],
+    "keywords": [
+     "떠올리기",
+     "알아보기",
+     "retrieval",
+     "effort"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "떠올리기 · 알아보기 · retrieval"
+    ],
+    "keywords": [
+     "검색어",
+     "생성",
+     "자동완성",
+     "search",
+     "suggestions"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "떠올리기 · 알아보기 · retrieval",
+     "로그인 · 암기 · recall"
+    ],
+    "keywords": [
+     "로그인",
+     "암기",
+     "recall",
+     "credentials"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "떠올리기 · 알아보기 · retrieval",
+     "메뉴 · 선택지 · 재인"
+    ],
+    "keywords": [
+     "메뉴",
+     "선택지",
+     "재인",
+     "menu",
+     "recognition"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "떠올리기 · 알아보기 · retrieval",
+     "방문기록 · 다시찾기 · browsing"
+    ],
+    "keywords": [
+     "방문기록",
+     "다시찾기",
+     "browsing",
+     "history"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "떠올리기 · 알아보기 · retrieval",
+     "명령어 · 기억 · 조작부노출"
+    ],
+    "keywords": [
+     "명령어",
+     "기억",
+     "조작부노출",
+     "visible",
+     "chrome"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 1,
+    "path": [
+     "기억부담 · 줄이기 · memory"
+    ],
+    "keywords": [
+     "기억부담",
+     "줄이기",
+     "memory",
+     "load"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 1,
+    "path": [
+     "재방문 · 연구출처 · revisitation"
+    ],
+    "keywords": [
+     "재방문",
+     "연구출처",
+     "revisitation",
+     "references"
+    ]
+   }
+  ]
+ },
+ "working-memory-external-memory": {
+  "outbound": [
+   "chunking",
+   "comparison-tables",
+   "minimize-cognitive-load",
+   "mobile-content",
+   "multi-tab-page-parking",
+   "short-term-memory-and-web-usability",
+   "user-mistakes",
+   "writing-domain-experts",
+   "young-adults-ux"
+  ],
+  "inbound": [
+   "complex-application-design",
+   "designing-for-waits-and-interruptions",
+   "flexibility-efficiency-heuristic",
+   "interaction-cost-definition",
+   "proximity-consequential-options",
+   "serial-task-switching",
+   "ten-usability-heuristics",
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "기억부담",
+     "단계간정보유지",
+     "이전화면기억",
+     "작업흐름",
+     "정보망각",
+     "memory-load",
+     "cross-step-recall",
+     "previous-step",
+     "task-flow",
+     "forgetting"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "작업기억 · 인지부하 · 기억용량"
+    ],
+    "keywords": [
+     "작업기억",
+     "인지부하",
+     "기억용량",
+     "작업지연",
+     "입력실수",
+     "working-memory",
+     "cognitive-load",
+     "limited-capacity",
+     "task-time",
+     "human-error"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "작업기억 · 인지부하 · 기억용량"
+    ],
+    "keywords": [
+     "작업기억",
+     "인지부하",
+     "이중과제",
+     "working-memory",
+     "cognitive-load",
+     "dual-task"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "작업기억 · 단기기억 · 청킹"
+    ],
+    "keywords": [
+     "작업기억",
+     "단기기억",
+     "청킹",
+     "working-memory",
+     "short-term-memory",
+     "chunking"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "개발자편향 · 사용자테스트 · 인지능력차이"
+    ],
+    "keywords": [
+     "개발자편향",
+     "사용자테스트",
+     "인지능력차이",
+     "난이도판단",
+     "대상사용자",
+     "developer-bias",
+     "user-testing",
+     "individual-differences",
+     "perceived-difficulty",
+     "not-the-user"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "개발자편향 · 사용자테스트 · 인지능력차이"
+    ],
+    "keywords": [
+     "작업기억",
+     "기억부담",
+     "사용성",
+     "working-memory",
+     "memory-burden",
+     "usability"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "개발자편향 · 사용자테스트 · 인지능력차이",
+     "외부기억 · 모바일읽기 · 스크래치패드"
+    ],
+    "keywords": [
+     "외부기억",
+     "모바일읽기",
+     "스크래치패드",
+     "external-memory",
+     "mobile-reading",
+     "scratchpad"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "개발자편향 · 사용자테스트 · 인지능력차이",
+     "외부기억 · 모바일읽기 · 스크래치패드"
+    ],
+    "keywords": [
+     "비교표",
+     "상품비교",
+     "나란히보기",
+     "외부기억",
+     "선택지원",
+     "comparison-table",
+     "product-comparison",
+     "side-by-side",
+     "external-memory",
+     "decision-support"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 2,
+    "path": [
+     "개발자편향 · 사용자테스트 · 인지능력차이",
+     "외부기억 · 작업기억 · UI기능"
+    ],
+    "keywords": [
+     "외부기억",
+     "작업기억",
+     "UI기능",
+     "external-memory",
+     "offload",
+     "task-performance"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "개발자편향 · 사용자테스트 · 인지능력차이",
+     "작업기억 · 참고문헌 · Baddeley"
+    ],
+    "keywords": [
+     "작업기억",
+     "참고문헌",
+     "Baddeley",
+     "Hitch",
+     "working-memory",
+     "reference"
+    ]
+   }
+  ]
+ },
+ "chunking": {
+  "outbound": [
+   "characteristics-minimalism",
+   "form-design-white-space",
+   "how-users-read-on-the-web",
+   "ia-questions-navigation-menus",
+   "legibility-readability-comprehension",
+   "menu-design",
+   "passwords-memory",
+   "recognition-and-recall",
+   "short-term-memory-and-web-usability",
+   "slips",
+   "variability-in-user-performance"
+  ],
+  "inbound": [
+   "fitts-law",
+   "gestalt-proximity",
+   "working-memory-external-memory"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "정보묶음",
+     "읽기부담",
+     "chunking",
+     "cognition"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "의미단위 · 기억한계 · memory"
+    ],
+    "keywords": [
+     "의미단위",
+     "기억한계",
+     "memory",
+     "chunk"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "긴본문 · 단락구분 · text"
+    ],
+    "keywords": [
+     "긴본문",
+     "단락구분",
+     "text",
+     "scanning"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "긴본문 · 단락구분 · text"
+    ],
+    "keywords": [
+     "소제목",
+     "대비",
+     "시각구분",
+     "heading",
+     "hierarchy"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "동영상 · 분절 · multimedia"
+    ],
+    "keywords": [
+     "동영상",
+     "분절",
+     "multimedia",
+     "segments"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "동영상 · 분절 · multimedia",
+     "일곱개 · 오해 · Miller"
+    ],
+    "keywords": [
+     "일곱개",
+     "오해",
+     "Miller",
+     "myth"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "동영상 · 분절 · multimedia",
+     "일곱개 · 오해 · Miller"
+    ],
+    "keywords": [
+     "메뉴개수",
+     "한계",
+     "적용오류",
+     "memory",
+     "limits"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "동영상 · 분절 · multimedia",
+     "일곱개 · 오해 · Miller"
+    ],
+    "keywords": [
+     "배경색",
+     "묶음",
+     "구분",
+     "grouping",
+     "background"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "이해하기 · 쉬운정보 · content"
+    ],
+    "keywords": [
+     "이해하기",
+     "쉬운정보",
+     "content",
+     "processing"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "이해하기 · 쉬운정보 · content",
+     "기억용량 · 원전 · Miller"
+    ],
+    "keywords": [
+     "기억용량",
+     "원전",
+     "Miller",
+     "reference"
+    ]
+   }
+  ]
+ },
+ "progressive-disclosure": {
+  "outbound": [
+   "accordions-complex-content",
+   "card-sorting-how-many-users-to-test",
+   "defer-secondary-content-for-mobile",
+   "ephemeral-web-based-applications",
+   "guidelines-for-visualizing-links",
+   "information-foraging",
+   "simplicity-vs-choice",
+   "training-wheels-user-interface",
+   "usability-101-introduction-to-usability",
+   "wizards"
+  ],
+  "inbound": [
+   "complex-application-design",
+   "confirmation-dialog",
+   "recognition-and-recall",
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "점진적 공개",
+     "인쇄 옵션 과다",
+     "고급 설정",
+     "progressive disclosure",
+     "print dialog",
+     "advanced options"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "점진적공개 · 단계적노출 · 정보계층"
+    ],
+    "keywords": [
+     "점진적공개",
+     "단계적노출",
+     "정보계층",
+     "progressive-disclosure",
+     "information-hierarchy",
+     "deferred-content",
+     "상세페이지",
+     "스펙더보기",
+     "핵심속성",
+     "product-page",
+     "full-specs",
+     "key-attributes"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "기능숨김 · 심성모형 · 기능우선순위"
+    ],
+    "keywords": [
+     "기능숨김",
+     "심성모형",
+     "기능우선순위",
+     "hidden-features",
+     "mental-model",
+     "feature-prioritization",
+     "고급설정접기",
+     "핵심기능우선",
+     "시스템이해",
+     "advanced-settings",
+     "core-features",
+     "system-understanding"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "고급 버튼 위치 · 버튼 이름 · 기본 기능 구분"
+    ],
+    "keywords": [
+     "고급 버튼 위치",
+     "버튼 이름",
+     "기본 기능 구분",
+     "information scent",
+     "button label",
+     "primary secondary split"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "고급 버튼 위치 · 버튼 이름 · 기본 기능 구분"
+    ],
+    "keywords": [
+     "공개단계",
+     "중첩깊이",
+     "계층수",
+     "disclosure-levels",
+     "nesting-depth",
+     "hierarchy-levels",
+     "설정메뉴중첩",
+     "3뎁스",
+     "메뉴길잃음",
+     "nested-settings",
+     "getting-lost",
+     "submenu-depth"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "고급 버튼 위치 · 버튼 이름 · 기본 기능 구분"
+    ],
+    "keywords": [
+     "설정 단계 과다",
+     "기능 묶기",
+     "여러 진입 경로",
+     "nested settings",
+     "feature grouping",
+     "card sorting"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "단계별공개 · 단계분리 · 순차흐름"
+    ],
+    "keywords": [
+     "단계별공개",
+     "단계분리",
+     "순차흐름",
+     "staged-disclosure",
+     "linear-flow",
+     "step-by-step",
+     "예약플로우",
+     "스텝UI",
+     "화면분할",
+     "booking-flow",
+     "multi-step-form",
+     "back-and-forth"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "단계별공개 · 단계분리 · 순차흐름"
+    ],
+    "keywords": [
+     "단계별 공개",
+     "호텔 예약 화면",
+     "결제 입력 분리",
+     "staged disclosure",
+     "booking flow",
+     "payment step"
+    ]
+   }
+  ]
+ },
+ "wizards": {
+  "outbound": [
+   "interaction-cost-definition",
+   "mental-models",
+   "modal-nonmodal-dialog"
+  ],
+  "inbound": [
+   "complex-application-design",
+   "flexibility-efficiency-heuristic",
+   "progressive-disclosure",
+   "proximity-consequential-options"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "마법사",
+     "입력양식",
+     "가끔하는작업",
+     "wizard",
+     "form",
+     "data-entry"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "마법사 · 단계별입력 · 사용자통제"
+    ],
+    "keywords": [
+     "마법사",
+     "단계별입력",
+     "사용자통제",
+     "wizard",
+     "step-by-step",
+     "branching"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "동적양식 · 마법사 · 분기"
+    ],
+    "keywords": [
+     "동적양식",
+     "마법사",
+     "분기",
+     "dynamic-form",
+     "wizard",
+     "branching"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "마법사 · 단계분할 · 화면공간"
+    ],
+    "keywords": [
+     "마법사",
+     "단계분할",
+     "화면공간",
+     "wizard",
+     "multistep-process",
+     "screen-real-estate",
+     "긴폼나누기",
+     "터치영역확대",
+     "스크롤감소",
+     "long-form-splitting",
+     "larger-targets",
+     "less-scrolling"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "조건분기 · 맞춤경로 · 관련필드"
+    ],
+    "keywords": [
+     "조건분기",
+     "맞춤경로",
+     "관련필드",
+     "conditional-branching",
+     "tailored-path",
+     "relevant-fields",
+     "결제폼",
+     "필드숨김",
+     "페이팔결제",
+     "checkout-form",
+     "conditional-fields",
+     "PayPal-checkout"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "마법사단점 · 클릭비용 · 단계비교"
+    ],
+    "keywords": [
+     "마법사단점",
+     "클릭비용",
+     "단계비교",
+     "wizard-disadvantages",
+     "interaction-cost",
+     "compare-steps"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "마법사단점 · 클릭비용 · 단계비교"
+    ],
+    "keywords": [
+     "중단복구",
+     "작업유실",
+     "맥락회복",
+     "interruptibility",
+     "work-loss",
+     "context-recovery",
+     "이어하기",
+     "임시저장",
+     "중도이탈",
+     "resume-later",
+     "save-draft",
+     "flow-abandonment"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "초보자용 · 드문작업 · 대체입력"
+    ],
+    "keywords": [
+     "초보자용",
+     "드문작업",
+     "대체입력",
+     "novice-users",
+     "infrequent-processes",
+     "faster-alternative",
+     "설정마법사",
+     "일괄입력",
+     "숙련자경로",
+     "setup-wizard",
+     "expert-shortcut",
+     "bulk-entry"
+    ]
+   }
+  ]
+ },
+ "interaction-cost-definition": {
+  "outbound": [
+   "attention-economy",
+   "how-little-do-users-read",
+   "minimize-cognitive-load",
+   "presenting-bulleted-lists",
+   "rewriting-content-brevity",
+   "scrolling-and-attention",
+   "search-not-enough",
+   "short-term-memory-and-web-usability",
+   "website-response-times",
+   "working-memory-external-memory"
+  ],
+  "inbound": [
+   "data-tables",
+   "direct-manipulation",
+   "error-message-guidelines",
+   "f-shaped-pattern-reading-web-content",
+   "flexibility-efficiency-heuristic",
+   "satisficing",
+   "serial-task-switching",
+   "wizards"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "상호작용 비용",
+     "interaction cost",
+     "사용자 노력",
+     "user effort",
+     "목표 달성",
+     "goal completion"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "상호작용비용 · 인지부하 · 기억부담"
+    ],
+    "keywords": [
+     "상호작용비용",
+     "인지부하",
+     "기억부담",
+     "주의전환",
+     "팝업",
+     "interaction-cost",
+     "cognitive-load",
+     "memory-load",
+     "attention-switching",
+     "popup"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "상호작용비용 · 인지부하 · 기억부담"
+    ],
+    "keywords": [
+     "접근성",
+     "난독증",
+     "운동장애",
+     "읽기부담",
+     "클릭난이도",
+     "accessibility",
+     "dyslexia",
+     "motor-impairment",
+     "reading-effort",
+     "click-difficulty",
+     "웹글쓰기",
+     "가독성",
+     "글머리기호",
+     "짧은문장",
+     "UX라이팅",
+     "writing-for-the-web",
+     "readability",
+     "bullet-points",
+     "concise-copy",
+     "UX-writing"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "자동완성 · 검색어추천 · 연관검색어"
+    ],
+    "keywords": [
+     "자동완성",
+     "검색어추천",
+     "연관검색어",
+     "입력제안",
+     "타이핑감소",
+     "autocomplete",
+     "autosuggest",
+     "typeahead",
+     "search-suggestions",
+     "typing-effort"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "자동완성 · 검색어추천 · 연관검색어"
+    ],
+    "keywords": [
+     "상호작용 비용",
+     "interaction cost",
+     "숨은 탭",
+     "hidden tabs",
+     "스크롤",
+     "scrolling"
+    ]
+   }
+  ]
+ },
+ "modes": {
+  "outbound": [
+   "confirmation-dialog",
+   "embarrassment",
+   "error-message-guidelines",
+   "modal-nonmodal-dialog",
+   "slips",
+   "spring-loaded-modes",
+   "stop-password-masking",
+   "ten-usability-heuristics",
+   "visibility-system-status"
+  ],
+  "inbound": [
+   "data-tables",
+   "error-message-guidelines"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "모드",
+     "mode",
+     "모드 오류",
+     "mode error",
+     "상태 표시",
+     "state signaling"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "캡스락 · Caps Lock · 모드"
+    ],
+    "keywords": [
+     "캡스락",
+     "Caps Lock",
+     "모드",
+     "mode",
+     "모드 없는 인터페이스",
+     "modeless interface"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "포토샵 · Photoshop · 도구 모드"
+    ],
+    "keywords": [
+     "포토샵",
+     "Photoshop",
+     "도구 모드",
+     "tool mode",
+     "커서 변화",
+     "cursor change"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "모드 착오 · 현재 모드 표시 · 전체 답장 실수"
+    ],
+    "keywords": [
+     "모드 착오",
+     "현재 모드 표시",
+     "전체 답장 실수",
+     "mode slip",
+     "mode indicator",
+     "reply all error"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "모드 착오 · 현재 모드 표시 · 전체 답장 실수"
+    ],
+    "keywords": [
+     "모드표시",
+     "활성상태",
+     "모드착오",
+     "mode-indicator",
+     "active-state",
+     "mode-slip",
+     "편집모드배지",
+     "커서변경",
+     "테두리강조",
+     "edit-mode-highlight",
+     "cursor-change",
+     "redundant-cue"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "모드 착오 · 현재 모드 표시 · 전체 답장 실수"
+    ],
+    "keywords": [
+     "편집 모드 표시",
+     "확인 대화상자",
+     "누르는 동안만 모드",
+     "edit mode indicator",
+     "confirmation dialog",
+     "quasimode"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "발견가능성 · 검색용이성 · 기능탐색"
+    ],
+    "keywords": [
+     "발견가능성",
+     "검색용이성",
+     "기능탐색",
+     "discoverability",
+     "findability",
+     "feature-visibility",
+     "숨은기능",
+     "메뉴못찾음",
+     "모드전용명령",
+     "hidden-command",
+     "mode-only-feature",
+     "where-is-it"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "발견가능성 · 검색용이성 · 기능탐색",
+     "모달창 · 비모달 · 대화상자"
+    ],
+    "keywords": [
+     "모달창",
+     "비모달",
+     "대화상자",
+     "modal-window",
+     "nonmodal",
+     "dialog",
+     "쿠키배너",
+     "팝업차단",
+     "레이어팝업",
+     "cookie-banner",
+     "blocking-popup",
+     "GDPR-popup"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 2,
+    "path": [
+     "보기전환 · 표시방식 · 데이터뷰",
+     "보기전환 · 표시방식 · 데이터뷰"
+    ],
+    "keywords": [
+     "보기전환",
+     "표시방식",
+     "데이터뷰",
+     "view-toggle",
+     "data-view",
+     "data-presentation",
+     "목록보기",
+     "아이콘보기",
+     "뷰스위처",
+     "list-view",
+     "icon-view",
+     "view-switcher"
+    ]
+   }
+  ]
+ },
+ "direct-manipulation": {
+  "outbound": [
+   "augmented-reality-ux",
+   "category-names-suck",
+   "direct-manipulation-analysis",
+   "drag-drop",
+   "drop-down-menus",
+   "flat-design",
+   "gui-slider-controls",
+   "interaction-cost-definition",
+   "measure-learnability",
+   "onboarding-tutorials",
+   "power-law-learning",
+   "recognition-and-recall",
+   "skeuomorphism",
+   "slips",
+   "ten-usability-heuristics",
+   "user-control-and-freedom",
+   "visibility-system-status"
+  ],
+  "inbound": [
+   "ai-paradigm",
+   "recognition-and-recall",
+   "response-times-3-important-limits",
+   "two-ux-gulfs-evaluation-execution",
+   "visibility-system-status"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "직접조작",
+     "보이는대상",
+     "direct",
+     "manipulation"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "이미지 · 조작사례 · interaction"
+    ],
+    "keywords": [
+     "이미지",
+     "조작사례",
+     "interaction",
+     "example"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "직접조작 · 구성조건 · defining"
+    ],
+    "keywords": [
+     "직접조작",
+     "구성조건",
+     "defining",
+     "features"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "직접조작 · 구성조건 · defining",
+     "대상 · 사라짐 · 지속표시"
+    ],
+    "keywords": [
+     "대상",
+     "사라짐",
+     "지속표시",
+     "object",
+     "visibility"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "직접조작 · 구성조건 · defining",
+     "명령어대신 · 손동작 · physical"
+    ],
+    "keywords": [
+     "명령어대신",
+     "손동작",
+     "physical",
+     "actions"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "직접조작 · 구성조건 · defining",
+     "단계조작 · 취소 · 즉시반응"
+    ],
+    "keywords": [
+     "단계조작",
+     "취소",
+     "즉시반응",
+     "reversible",
+     "feedback"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "직접조작 · 구성조건 · defining",
+     "초보자 · 빠른학습 · rapid"
+    ],
+    "keywords": [
+     "초보자",
+     "빠른학습",
+     "rapid",
+     "learning"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "실물모방 · 조작차이 · skeuomorphism"
+    ],
+    "keywords": [
+     "실물모방",
+     "조작차이",
+     "skeuomorphism",
+     "distinction"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "단점 · 적용한계 · design"
+    ],
+    "keywords": [
+     "단점",
+     "적용한계",
+     "design",
+     "tradeoffs"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "단점 · 적용한계 · design",
+     "대량작업 · 느림 · bulk"
+    ],
+    "keywords": [
+     "대량작업",
+     "느림",
+     "bulk",
+     "actions"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "단점 · 적용한계 · design",
+     "반복작업 · 자동화 · repetitive"
+    ],
+    "keywords": [
+     "반복작업",
+     "자동화",
+     "repetitive",
+     "tasks"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "단점 · 적용한계 · design",
+     "제스처 · 오터치 · gesture"
+    ],
+    "keywords": [
+     "제스처",
+     "오터치",
+     "gesture",
+     "errors"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "단점 · 적용한계 · design",
+     "시각장애 · 대체수단 · accessibility"
+    ],
+    "keywords": [
+     "시각장애",
+     "대체수단",
+     "accessibility",
+     "alternatives"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 1,
+    "path": [
+     "선택기준 · 적합성 · interaction"
+    ],
+    "keywords": [
+     "선택기준",
+     "적합성",
+     "interaction",
+     "styles"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 1,
+    "path": [
+     "직접조작 · 연구원전 · Shneiderman"
+    ],
+    "keywords": [
+     "직접조작",
+     "연구원전",
+     "Shneiderman",
+     "reference"
+    ]
+   }
+  ]
+ },
+ "flexibility-efficiency-heuristic": {
+  "outbound": [
+   "category-names-suck",
+   "customization-of-uis-and-products",
+   "duplicate-links",
+   "enhancement",
+   "interaction-cost-definition",
+   "iphone-x",
+   "measure-learnability",
+   "mental-models",
+   "novice-vs-expert-users",
+   "personalization",
+   "reduce-redundancydecrease-duplicated-design-decisions",
+   "ten-usability-heuristics",
+   "ui-accelerators",
+   "ui-copy",
+   "wizards",
+   "working-memory-external-memory"
+  ],
+  "inbound": [
+   "usability-heuristics-complex-applications",
+   "user-control-and-freedom"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "단축경로",
+     "반복업무",
+     "flexibility",
+     "efficiency"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "초보자 · 도움 · 숙련자"
+    ],
+    "keywords": [
+     "초보자",
+     "도움",
+     "숙련자",
+     "experts",
+     "novices"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "초보자 · 도움 · 숙련자"
+    ],
+    "keywords": [
+     "상충요구",
+     "안내속도",
+     "guidance",
+     "speed"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "같은작업 · 여러경로 · alternative"
+    ],
+    "keywords": [
+     "같은작업",
+     "여러경로",
+     "alternative",
+     "methods"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "같은작업 · 여러경로 · alternative"
+    ],
+    "keywords": [
+     "선택경로",
+     "복잡도",
+     "flexibility",
+     "tradeoff"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "같은작업 · 여러경로 · alternative"
+    ],
+    "keywords": [
+     "개인화",
+     "익숙한작업",
+     "adaptive",
+     "personalization"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "반복속도 · 단축키 · shortcuts"
+    ],
+    "keywords": [
+     "반복속도",
+     "단축키",
+     "shortcuts",
+     "accelerators"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "반복속도 · 단축키 · shortcuts"
+    ],
+    "keywords": [
+     "명령묶음",
+     "자동화",
+     "macros",
+     "automation"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "학습단계 · 효율개선 · flexible"
+    ],
+    "keywords": [
+     "학습단계",
+     "효율개선",
+     "flexible",
+     "interaction"
+    ]
+   }
+  ]
+ },
+ "fitts-law": {
+  "outbound": [
+   "4-ios-rules-break",
+   "chunking",
+   "closeness-of-actions-and-objects-gui",
+   "expandable-menus",
+   "icon-usability",
+   "scaling-user-interfaces",
+   "short-term-memory-and-web-usability",
+   "touch-target-size",
+   "ui-copy"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "이동시간",
+     "표적크기",
+     "pointing",
+     "distance"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "운동연구 · 기원 · Fitts"
+    ],
+    "keywords": [
+     "운동연구",
+     "기원",
+     "Fitts",
+     "history"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "거리 · 너비 · 난이도"
+    ],
+    "keywords": [
+     "거리",
+     "너비",
+     "난이도",
+     "target",
+     "width"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "거리 · 너비 · 난이도"
+    ],
+    "keywords": [
+     "비선형",
+     "속도",
+     "로그함수",
+     "logarithmic",
+     "movement"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "초기이동 · 미세조정 · movement"
+    ],
+    "keywords": [
+     "초기이동",
+     "미세조정",
+     "movement",
+     "correction"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "크기 · 거리 · 설계"
+    ],
+    "keywords": [
+     "크기",
+     "거리",
+     "설계",
+     "pointing",
+     "guidelines"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 3,
+    "path": [
+     "크기 · 거리 · 설계",
+     "작은버튼 · 확대 · larger",
+     "작은버튼 · 확대 · larger"
+    ],
+    "keywords": [
+     "작은버튼",
+     "확대",
+     "larger",
+     "targets"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 3,
+    "path": [
+     "크기 · 거리 · 설계",
+     "작은버튼 · 확대 · larger",
+     "아이콘 · 글자 · 클릭범위"
+    ],
+    "keywords": [
+     "아이콘",
+     "글자",
+     "클릭범위",
+     "icon",
+     "labels"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 3,
+    "path": [
+     "크기 · 거리 · 설계",
+     "작은버튼 · 확대 · larger",
+     "화면모서리 · 끝점 · edge"
+    ],
+    "keywords": [
+     "화면모서리",
+     "끝점",
+     "edge",
+     "targets"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 3,
+    "path": [
+     "크기 · 거리 · 설계",
+     "작은버튼 · 확대 · larger",
+     "화면모서리 · 끝점 · edge"
+    ],
+    "keywords": [
+     "작업표시줄",
+     "모서리접근",
+     "taskbar",
+     "edges"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 3,
+    "path": [
+     "크기 · 거리 · 설계",
+     "작은버튼 · 확대 · larger",
+     "인접버튼 · 오클릭 · crowded"
+    ],
+    "keywords": [
+     "인접버튼",
+     "오클릭",
+     "crowded",
+     "controls"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 3,
+    "path": [
+     "크기 · 거리 · 설계",
+     "작은버튼 · 확대 · larger",
+     "여백만확대 · 시각크기 · invisible"
+    ],
+    "keywords": [
+     "여백만확대",
+     "시각크기",
+     "invisible",
+     "padding"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 3,
+    "path": [
+     "크기 · 거리 · 설계",
+     "메뉴배치 · 이동거리 · menu",
+     "메뉴배치 · 이동거리 · menu"
+    ],
+    "keywords": [
+     "메뉴배치",
+     "이동거리",
+     "menu",
+     "selection"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 3,
+    "path": [
+     "크기 · 거리 · 설계",
+     "메뉴배치 · 이동거리 · menu",
+     "메뉴배치 · 이동거리 · menu"
+    ],
+    "keywords": [
+     "선형목록",
+     "항목접근",
+     "linear",
+     "menu"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 3,
+    "path": [
+     "크기 · 거리 · 설계",
+     "메뉴배치 · 이동거리 · menu",
+     "연속과업 · 가까운버튼 · related"
+    ],
+    "keywords": [
+     "연속과업",
+     "가까운버튼",
+     "related",
+     "controls"
+    ]
+   },
+   {
+    "section": 16,
+    "level": 1,
+    "path": [
+     "이동비용 · 조작효율 · motor"
+    ],
+    "keywords": [
+     "이동비용",
+     "조작효율",
+     "motor",
+     "effort"
+    ]
+   },
+   {
+    "section": 17,
+    "level": 1,
+    "path": [
+     "포인팅 · 연구출처 · pointing"
+    ],
+    "keywords": [
+     "포인팅",
+     "연구출처",
+     "pointing",
+     "studies"
+    ]
+   }
+  ]
+ },
+ "keyboard-accessibility": {
+  "outbound": [],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "마우스없이",
+     "키보드탐색",
+     "keyboard",
+     "accessibility"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "탭키 · 이동순서 · 점검"
+    ],
+    "keywords": [
+     "탭키",
+     "이동순서",
+     "점검",
+     "keyboard",
+     "test"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "현재포커스 · 안보임 · focus"
+    ],
+    "keywords": [
+     "현재포커스",
+     "안보임",
+     "focus",
+     "visibility"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "조작요소 · 접근불가 · interactive"
+    ],
+    "keywords": [
+     "조작요소",
+     "접근불가",
+     "interactive",
+     "controls"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "조작요소 · 접근불가 · interactive"
+    ],
+    "keywords": [
+     "드롭다운",
+     "열기",
+     "선택",
+     "keyboard",
+     "dropdown"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "반복메뉴 · 건너뛰기 · skip"
+    ],
+    "keywords": [
+     "반복메뉴",
+     "건너뛰기",
+     "skip",
+     "navigation"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "키보드전용 · 접근성 · keyboard"
+    ],
+    "keywords": [
+     "키보드전용",
+     "접근성",
+     "keyboard",
+     "access"
+    ]
+   }
+  ]
+ },
+ "data-tables": {
+  "outbound": [
+   "accordions-complex-content",
+   "cards-component",
+   "choosing-chart-types",
+   "comparison-tables",
+   "drag-drop",
+   "interaction-cost-definition",
+   "mobile-tables",
+   "modal-nonmodal-dialog",
+   "modes",
+   "state-switch-buttons",
+   "text-scanning-patterns-eyetracking",
+   "ui-accelerators"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "표사용",
+     "찾기",
+     "비교",
+     "수정",
+     "행동",
+     "table",
+     "tasks"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "카드 · 표 · 선택기준"
+    ],
+    "keywords": [
+     "카드",
+     "표",
+     "선택기준",
+     "cards",
+     "tables"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "표에서 · 하는일 · common"
+    ],
+    "keywords": [
+     "표에서",
+     "하는일",
+     "common",
+     "tasks"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "표에서 · 하는일 · common",
+     "조건검색 · 필터 · 일치행"
+    ],
+    "keywords": [
+     "조건검색",
+     "필터",
+     "일치행",
+     "find",
+     "records"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "표에서 · 하는일 · common",
+     "여러값 · 비교 · 대조"
+    ],
+    "keywords": [
+     "여러값",
+     "비교",
+     "대조",
+     "compare",
+     "data"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "표에서 · 하는일 · common",
+     "행열고정 · 헤더 · 유지"
+    ],
+    "keywords": [
+     "행열고정",
+     "헤더",
+     "유지",
+     "frozen",
+     "headers"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "표에서 · 하는일 · common",
+     "열재정렬 · 숨기기 · 인접비교"
+    ],
+    "keywords": [
+     "열재정렬",
+     "숨기기",
+     "인접비교",
+     "reorder",
+     "columns"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "표에서 · 하는일 · common",
+     "한행 · 상세보기 · 편집추가"
+    ],
+    "keywords": [
+     "한행",
+     "상세보기",
+     "편집추가",
+     "row",
+     "editing"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 2,
+    "path": [
+     "표에서 · 하는일 · common",
+     "한행 · 상세보기 · 편집추가"
+    ],
+    "keywords": [
+     "행펼치기",
+     "맥락유지",
+     "accordion",
+     "details"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "레코드 · 작업 · 적용"
+    ],
+    "keywords": [
+     "레코드",
+     "작업",
+     "적용",
+     "record",
+     "actions"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "레코드 · 작업 · 적용",
+     "개별행 · 동작 · 위치"
+    ],
+    "keywords": [
+     "개별행",
+     "동작",
+     "위치",
+     "inline",
+     "actions"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "레코드 · 작업 · 적용",
+     "다중선택 · 일괄적용 · batch"
+    ],
+    "keywords": [
+     "다중선택",
+     "일괄적용",
+     "batch",
+     "actions"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 1,
+    "path": [
+     "표설계 · 정보밀도 · data"
+    ],
+    "keywords": [
+     "표설계",
+     "정보밀도",
+     "data",
+     "presentation"
+    ]
+   }
+  ]
+ },
+ "empty-state-interface-design": {
+  "outbound": [
+   "complex-application-design-framework",
+   "dashboards-preattentive",
+   "help-and-documentation",
+   "indicators-validations-notifications",
+   "measure-learnability",
+   "navigation-ia-tests",
+   "progress-indicators",
+   "search-no-results-serp",
+   "usability-101-introduction-to-usability",
+   "visibility-system-status"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "빈상태",
+     "첫사용",
+     "empty",
+     "states"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "비어있는영역",
+     "안내부족",
+     "blank",
+     "panel"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "빈목록 · 원인 · 상태표시"
+    ],
+    "keywords": [
+     "빈목록",
+     "원인",
+     "상태표시",
+     "status",
+     "feedback"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "빈목록 · 원인 · 상태표시"
+    ],
+    "keywords": [
+     "로드중",
+     "결과없음",
+     "구별",
+     "loading",
+     "empty"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "맥락도움 · 사용법 · 예시"
+    ],
+    "keywords": [
+     "맥락도움",
+     "사용법",
+     "예시",
+     "learning",
+     "cues"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "맥락도움 · 사용법 · 예시"
+    ],
+    "keywords": [
+     "첫설정",
+     "유도",
+     "사례",
+     "onboarding",
+     "guidance"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "빈목록 · 바로추가 · 행동경로"
+    ],
+    "keywords": [
+     "빈목록",
+     "바로추가",
+     "행동경로",
+     "direct",
+     "action"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "빈목록 · 바로추가 · 행동경로"
+    ],
+    "keywords": [
+     "다음단계",
+     "바로가기",
+     "task",
+     "entry"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "첫화면 · 설계 · empty"
+    ],
+    "keywords": [
+     "첫화면",
+     "설계",
+     "empty",
+     "design"
+    ]
+   }
+  ]
+ },
+ "slips": {
+  "outbound": [
+   "mental-models",
+   "minimize-cognitive-load",
+   "passwords-memory",
+   "radio-buttons-default-selection",
+   "recognition-and-recall",
+   "ten-usability-heuristics",
+   "the-power-of-defaults",
+   "user-mistakes",
+   "why-web-users-scan-instead-reading"
+  ],
+  "inbound": [
+   "chunking",
+   "direct-manipulation",
+   "error-prevention",
+   "modes",
+   "proximity-consequential-options",
+   "serial-task-switching",
+   "usability-101-introduction-to-usability",
+   "usability-heuristics-complex-applications",
+   "user-mistakes",
+   "ux-expert-reviews"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "사용자 오류 예방",
+     "디자이너 책임",
+     "재설계",
+     "error prevention",
+     "user error blame",
+     "redesign"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "부주의 실수 · 착오 · 경고등 오해"
+    ],
+    "keywords": [
+     "부주의 실수",
+     "착오",
+     "경고등 오해",
+     "slip",
+     "mistake",
+     "mental model"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "숙련 사용자 실수 · 자동적 조작 · 입력 확인 유도"
+    ],
+    "keywords": [
+     "숙련 사용자 실수",
+     "자동적 조작",
+     "입력 확인 유도",
+     "expert slips",
+     "autopilot",
+     "guide users"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "제약조건 · 입력제한 · 실수방지"
+    ],
+    "keywords": [
+     "제약조건",
+     "입력제한",
+     "실수방지",
+     "constraints",
+     "input-restriction",
+     "error-prevention",
+     "날짜선택기",
+     "달력위젯",
+     "기간검증",
+     "date-picker",
+     "calendar-widget",
+     "date-range"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "검색제안 · 자동완성 · 오타방지"
+    ],
+    "keywords": [
+     "검색제안",
+     "자동완성",
+     "오타방지",
+     "search-suggestions",
+     "autocomplete",
+     "typo-prevention",
+     "연관검색어",
+     "추천검색어",
+     "모바일검색",
+     "type-ahead",
+     "mobile-search",
+     "no-results"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "기본값 · 사전설정 · 추천값"
+    ],
+    "keywords": [
+     "기본값",
+     "사전설정",
+     "추천값",
+     "defaults",
+     "presets",
+     "suggested-values",
+     "빠른선택",
+     "스누즈옵션",
+     "시간입력",
+     "quick-pick",
+     "snooze-options",
+     "time-entry"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "자동서식 · 유연한입력 · 입력마스크"
+    ],
+    "keywords": [
+     "자동서식",
+     "유연한입력",
+     "입력마스크",
+     "auto-formatting",
+     "forgiving-format",
+     "input-mask",
+     "전화번호필드",
+     "하이픈자동입력",
+     "폼검증",
+     "phone-field",
+     "form-validation",
+     "format-as-you-type"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "자동서식 · 유연한입력 · 입력마스크"
+    ],
+    "keywords": [
+     "전화번호 입력",
+     "자동 서식",
+     "입력 확인",
+     "forgiving formatting",
+     "phone number field",
+     "input mask"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "주의 분산 · 기억 실수 · 부담 줄이기"
+    ],
+    "keywords": [
+     "주의 분산",
+     "기억 실수",
+     "부담 줄이기",
+     "slip prevention",
+     "memory lapse",
+     "reduce burden"
+    ]
+   }
+  ]
+ },
+ "user-mistakes": {
+  "outbound": [
+   "childrens-websites-usability-issues",
+   "clickable-elements",
+   "confirmation-dialog",
+   "indicators-validations-notifications",
+   "mental-models",
+   "slips"
+  ],
+  "inbound": [
+   "confirmation-dialog",
+   "proximity-consequential-options",
+   "slips",
+   "usability-101-introduction-to-usability",
+   "usability-heuristics-complex-applications",
+   "visibility-system-status",
+   "working-memory-external-memory"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "영상 게임 혼동",
+     "잘못된 목표",
+     "기대 불일치",
+     "conscious mistake",
+     "video looks like game",
+     "expectation mismatch"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "작업 결과 확인 · 기대와 다른 동작 · 사이트 이탈"
+    ],
+    "keywords": [
+     "작업 결과 확인",
+     "기대와 다른 동작",
+     "사이트 이탈",
+     "two gulfs",
+     "action feedback",
+     "site abandonment"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "사용자 조사 · 맥락 조사 · 사용성 테스트"
+    ],
+    "keywords": [
+     "사용자 조사",
+     "맥락 조사",
+     "사용성 테스트",
+     "contextual inquiry",
+     "field study",
+     "usability testing"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "회색 날짜 · 달력 예약 · 디자인 관례"
+    ],
+    "keywords": [
+     "회색 날짜",
+     "달력 예약",
+     "디자인 관례",
+     "greyed out dates",
+     "date picker",
+     "design conventions"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "행동유도성 · 기표 · 버튼그림자"
+    ],
+    "keywords": [
+     "행동유도성",
+     "기표",
+     "버튼그림자",
+     "입력필드구분",
+     "클릭가능표시",
+     "affordance",
+     "signifier",
+     "button-shadow",
+     "input-field",
+     "clickability"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "미리보기 · 적용전확인 · 렌더링대기"
+    ],
+    "keywords": [
+     "미리보기",
+     "적용전확인",
+     "렌더링대기",
+     "결과예측",
+     "시간낭비방지",
+     "preview",
+     "before-apply",
+     "rendering-time",
+     "heavyweight-action",
+     "evaluation-gulf"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "공통 오류 예방 · 실수와 착오 · 심각도 감소"
+    ],
+    "keywords": [
+     "공통 오류 예방",
+     "실수와 착오",
+     "심각도 감소",
+     "error prevention",
+     "slips and mistakes",
+     "error severity"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "공통 오류 예방 · 실수와 착오 · 심각도 감소",
+     "기억 부담 · 다단계 예약 · 중단 후 재개"
+    ],
+    "keywords": [
+     "기억 부담",
+     "다단계 예약",
+     "중단 후 재개",
+     "memory burden",
+     "multistep process",
+     "resume task"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 2,
+    "path": [
+     "공통 오류 예방 · 실수와 착오 · 심각도 감소",
+     "확인창남발 · 확인대화상자 · 재확인팝업"
+    ],
+    "keywords": [
+     "확인창남발",
+     "확인대화상자",
+     "재확인팝업",
+     "습관적클릭",
+     "작업방해",
+     "confirmation-dialog",
+     "confirmation-fatigue",
+     "are-you-sure",
+     "habitual-click",
+     "workflow-interruption"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "공통 오류 예방 · 실수와 착오 · 심각도 감소",
+     "실행 취소 · 실수 삭제 · 전송 취소"
+    ],
+    "keywords": [
+     "실행 취소",
+     "실수 삭제",
+     "전송 취소",
+     "undo",
+     "accidental delete",
+     "undo send"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "공통 오류 예방 · 실수와 착오 · 심각도 감소",
+     "글자수제한 · 실시간검증 · 남은글자수"
+    ],
+    "keywords": [
+     "글자수제한",
+     "실시간검증",
+     "남은글자수",
+     "사전경고",
+     "입력중알림",
+     "character-limit",
+     "real-time-validation",
+     "character-counter",
+     "early-warning",
+     "as-you-type"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 1,
+    "path": [
+     "삭제 전 확인 · 사전 경고 · 정신 모형 형성"
+    ],
+    "keywords": [
+     "삭제 전 확인",
+     "사전 경고",
+     "정신 모형 형성",
+     "double check",
+     "warn before delete",
+     "design patterns"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "삭제 전 확인 · 사전 경고 · 정신 모형 형성",
+     "참고 문헌 · 돈 노먼 · 일상 디자인"
+    ],
+    "keywords": [
+     "참고 문헌",
+     "돈 노먼",
+     "일상 디자인",
+     "Don Norman",
+     "The Design of Everyday Things",
+     "reference"
+    ]
+   }
+  ]
+ },
+ "error-prevention": {
+  "outbound": [
+   "confirmation-dialog",
+   "glanceable-fonts",
+   "menu-design",
+   "slips",
+   "ten-usability-heuristics"
+  ],
+  "inbound": [
+   "confirmation-dialog"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "오경보",
+     "사용자탓",
+     "시스템설계",
+     "error",
+     "prevention"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "잘못누름 · 부주의 · 실수"
+    ],
+    "keywords": [
+     "잘못누름",
+     "부주의",
+     "실수",
+     "slips"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "잘못누름 · 부주의 · 실수"
+    ],
+    "keywords": [
+     "실수유발",
+     "원인",
+     "예방장치",
+     "error",
+     "safeguards"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "잘못누름 · 부주의 · 실수"
+    ],
+    "keywords": [
+     "훈련",
+     "실전",
+     "혼동",
+     "drill",
+     "alert"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "위험한선택 · 유사한라벨 · confusing"
+    ],
+    "keywords": [
+     "위험한선택",
+     "유사한라벨",
+     "confusing",
+     "options"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "위험한선택 · 유사한라벨 · confusing"
+    ],
+    "keywords": [
+     "확인창",
+     "결과예고",
+     "confirmation",
+     "details"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "발송취소 · 복구불가 · undo"
+    ],
+    "keywords": [
+     "발송취소",
+     "복구불가",
+     "undo",
+     "capability"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "개인책임 · 설계결함 · blame"
+    ],
+    "keywords": [
+     "개인책임",
+     "설계결함",
+     "blame",
+     "design"
+    ]
+   }
+  ]
+ },
+ "confirmation-dialog": {
+  "outbound": [
+   "customization",
+   "do-interface-standards-stifle-design-creativity",
+   "does-user-annoyance-matter",
+   "error-prevention",
+   "how-users-read-on-the-web",
+   "icon-usability",
+   "legibility-readability-comprehension",
+   "modal-nonmodal-dialog",
+   "personalization",
+   "progressive-disclosure",
+   "ten-usability-heuristics",
+   "the-power-of-defaults",
+   "usability-101-introduction-to-usability",
+   "user-centric-language",
+   "user-mistakes",
+   "voice-interaction-ux"
+  ],
+  "inbound": [
+   "error-prevention",
+   "modes",
+   "proximity-consequential-options",
+   "serial-task-switching",
+   "user-mistakes"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "확인 창",
+     "오류 예방",
+     "작업 방해",
+     "confirmation dialog",
+     "error prevention",
+     "interruption"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "파일 삭제",
+     "구체성 부족",
+     "습관적 클릭",
+     "delete confirmation",
+     "specificity",
+     "automatic yes"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "확인창",
+     "컨펌창",
+     "삭제확인",
+     "결과안내",
+     "구체적문구",
+     "confirmation-dialog",
+     "confirm-modal",
+     "delete-confirmation",
+     "consequence-message",
+     "specificity"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "버튼문구 · 버튼라벨 · 선택지문구"
+    ],
+    "keywords": [
+     "버튼문구",
+     "버튼라벨",
+     "선택지문구",
+     "예아니요",
+     "마이크로카피",
+     "button-label",
+     "action-label",
+     "Yes-No",
+     "response-options",
+     "microcopy"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "버튼문구 · 버튼라벨 · 선택지문구"
+    ],
+    "keywords": [
+     "위험작업",
+     "파괴적동작",
+     "직접입력확인",
+     "삭제방지",
+     "습관적클릭",
+     "destructive-action",
+     "type-to-confirm",
+     "friction",
+     "dangerous-operation",
+     "accidental-deletion"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "버튼문구 · 버튼라벨 · 선택지문구"
+    ],
+    "keywords": [
+     "삭제어 직접 입력",
+     "위험 작업",
+     "다시 묻지 않기",
+     "type DELETE",
+     "destructive action",
+     "do not ask again"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "버튼문구 · 버튼라벨 · 선택지문구"
+    ],
+    "keywords": [
+     "확인빈도",
+     "경고피로",
+     "맞춤임계값",
+     "결제확인",
+     "이체실수",
+     "confirmation-fatigue",
+     "warning-fatigue",
+     "personalized-threshold",
+     "payment-confirmation",
+     "task-analysis"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "버튼문구 · 버튼라벨 · 선택지문구"
+    ],
+    "keywords": [
+     "실행 취소",
+     "실수 복구",
+     "오류 감소",
+     "undo",
+     "user errors",
+     "customer satisfaction"
+    ]
+   }
+  ]
+ },
+ "proximity-consequential-options": {
+  "outbound": [
+   "confirmation-dialog",
+   "contextual-menus",
+   "dashboards-preattentive",
+   "drop-down-menus",
+   "error-message-guidelines",
+   "first-impressions-human-automaticity",
+   "gestalt-proximity",
+   "slips",
+   "top-10-application-design-mistakes",
+   "user-control-and-freedom",
+   "user-mistakes",
+   "wizards",
+   "working-memory-external-memory"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "위험버튼",
+     "인접",
+     "오클릭",
+     "destructive",
+     "actions"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "주의분산",
+     "실수유발",
+     "distracted",
+     "user"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "삭제버튼",
+     "배치사례",
+     "delete",
+     "proximity"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "모양구분 · 위험조작 · shape"
+    ],
+    "keywords": [
+     "모양구분",
+     "위험조작",
+     "shape",
+     "coding"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "모양구분 · 위험조작 · shape"
+    ],
+    "keywords": [
+     "주의부족",
+     "시각신호",
+     "distracted",
+     "controls"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "색상외 · 중복단서 · redundant"
+    ],
+    "keywords": [
+     "색상외",
+     "중복단서",
+     "redundant",
+     "signals"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "색상외 · 중복단서 · redundant"
+    ],
+    "keywords": [
+     "조작구별",
+     "모바일사례",
+     "visual",
+     "differentiation"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "위험동작 · 거리두기 · separate"
+    ],
+    "keywords": [
+     "위험동작",
+     "거리두기",
+     "separate",
+     "controls"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "시각구분 · 참고자료 · coding"
+    ],
+    "keywords": [
+     "시각구분",
+     "참고자료",
+     "coding",
+     "references"
+    ]
+   }
+  ]
+ },
+ "user-control-and-freedom": {
+  "outbound": [
+   "browser-and-gui-chrome",
+   "cancel-vs-close",
+   "contextual-menus",
+   "flexibility-efficiency-heuristic",
+   "icon-usability",
+   "ios-7",
+   "new-browser-windows-and-tabs",
+   "overuse-of-overlays",
+   "popups",
+   "ten-usability-heuristics",
+   "text-over-images",
+   "vanity-metrics"
+  ],
+  "inbound": [
+   "complex-apps-users",
+   "direct-manipulation",
+   "proximity-consequential-options",
+   "satisficing",
+   "serial-task-switching",
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "실수",
+     "변심",
+     "빠져나가기",
+     "user",
+     "control"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "이전단계 · 뒤로가기 · back"
+    ],
+    "keywords": [
+     "이전단계",
+     "뒤로가기",
+     "back",
+     "navigation"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "이전단계 · 뒤로가기 · back"
+    ],
+    "keywords": [
+     "선택변경",
+     "이전화면",
+     "change",
+     "selection"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "오버레이 · 뒤로가기 · 기대"
+    ],
+    "keywords": [
+     "오버레이",
+     "뒤로가기",
+     "기대",
+     "back",
+     "link"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "오버레이 · 뒤로가기 · 기대"
+    ],
+    "keywords": [
+     "모바일",
+     "복귀버튼",
+     "mobile",
+     "back"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "닫기 · 위치 · 출구찾기"
+    ],
+    "keywords": [
+     "닫기",
+     "위치",
+     "출구찾기",
+     "visible",
+     "exit"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "중도취소 · 진행중단 · cancel"
+    ],
+    "keywords": [
+     "중도취소",
+     "진행중단",
+     "cancel",
+     "action"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "변경취소 · 이전상태 · undo"
+    ],
+    "keywords": [
+     "변경취소",
+     "이전상태",
+     "undo",
+     "recovery"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "숨은제스처 · 취소발견 · discoverable"
+    ],
+    "keywords": [
+     "숨은제스처",
+     "취소발견",
+     "discoverable",
+     "undo"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "통제감 · 자유로운탐색 · control"
+    ],
+    "keywords": [
+     "통제감",
+     "자유로운탐색",
+     "control",
+     "freedom"
+    ]
+   }
+  ]
+ },
+ "error-message-guidelines": {
+  "outbound": [
+   "animation-usability",
+   "gestalt-proximity",
+   "hostile-error-messages",
+   "interaction-cost-definition",
+   "legibility-readability-comprehension",
+   "mental-models",
+   "minimize-cognitive-load",
+   "modes",
+   "ten-usability-heuristics",
+   "tone-of-voice-dimensions",
+   "ui-accelerators",
+   "usability-101-introduction-to-usability",
+   "visual-treatments-accessibility"
+  ],
+  "inbound": [
+   "modes",
+   "proximity-consequential-options",
+   "serial-task-switching",
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "오류 메시지",
+     "가시성",
+     "복구 안내",
+     "error message",
+     "visibility",
+     "user effort"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "오류표시 · 색각이상 · 색맹"
+    ],
+    "keywords": [
+     "오류표시",
+     "색각이상",
+     "색맹",
+     "접근성",
+     "시각신호",
+     "error-indicator",
+     "color-blindness",
+     "color-vision-deficiency",
+     "accessibility",
+     "redundant-cues"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "오류표시 · 색각이상 · 색맹"
+    ],
+    "keywords": [
+     "유효성검사",
+     "인라인검증",
+     "오류표시시점",
+     "조기오류",
+     "포커스이탈",
+     "form-validation",
+     "inline-validation",
+     "premature-error",
+     "on-blur",
+     "error-timing"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "해결방법안내 · 재입고알림 · 품절문구"
+    ],
+    "keywords": [
+     "해결방법안내",
+     "재입고알림",
+     "품절문구",
+     "대안제시",
+     "오류복구",
+     "constructive-advice",
+     "restock-notification",
+     "out-of-stock",
+     "error-recovery",
+     "next-step"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "해결방법안내 · 재입고알림 · 품절문구"
+    ],
+    "keywords": [
+     "비난 없는 문구",
+     "긍정적 어조",
+     "유머 자제",
+     "error tone",
+     "blame-free wording",
+     "constructive message"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "실수예방 · 첨부누락 · 전송전경고"
+    ],
+    "keywords": [
+     "실수예방",
+     "첨부누락",
+     "전송전경고",
+     "사전감지",
+     "무반응",
+     "error-prevention",
+     "missing-attachment",
+     "pre-send-warning",
+     "slip-detection",
+     "silent-failure"
+    ]
+   }
+  ]
+ },
+ "visibility-system-status": {
+  "outbound": [
+   "direct-manipulation",
+   "ideologies-of-web-design",
+   "indicators-validations-notifications",
+   "interaction-branding",
+   "modal-nonmodal-dialog",
+   "progress-indicators",
+   "response-times-3-important-limits",
+   "scarcity-principle-ux",
+   "service-design-101",
+   "social-proof-ux",
+   "ten-usability-heuristics",
+   "time-to-make-tech-work",
+   "trustworthy-design",
+   "two-ux-gulfs-evaluation-execution",
+   "user-mistakes",
+   "voice-interaction-ux"
+  ],
+  "inbound": [
+   "designing-for-waits-and-interruptions",
+   "direct-manipulation",
+   "empty-state-interface-design",
+   "modes",
+   "usability-heuristics-complex-applications"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "처리상태",
+     "불확실성",
+     "status",
+     "visibility"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "현재위치 · 다음행동 · 판단"
+    ],
+    "keywords": [
+     "현재위치",
+     "다음행동",
+     "판단",
+     "system",
+     "state"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "입력반응 · 즉시확인 · interaction"
+    ],
+    "keywords": [
+     "입력반응",
+     "즉시확인",
+     "interaction",
+     "feedback"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "입력반응 · 즉시확인 · interaction"
+    ],
+    "keywords": [
+     "모바일",
+     "터치반응",
+     "시선",
+     "mobile",
+     "response"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "입력반응 · 즉시확인 · interaction"
+    ],
+    "keywords": [
+     "결과가안보임",
+     "간접확인",
+     "invisible",
+     "effect"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "주의필요 · 다음조치 · 안내"
+    ],
+    "keywords": [
+     "주의필요",
+     "다음조치",
+     "안내",
+     "action",
+     "cues"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "주의필요 · 다음조치 · 안내"
+    ],
+    "keywords": [
+     "백그라운드",
+     "변경알림",
+     "background",
+     "events"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "신뢰 · 투명한소통 · communication"
+    ],
+    "keywords": [
+     "신뢰",
+     "투명한소통",
+     "communication",
+     "trust"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "현재상태 · 안내원칙 · status"
+    ],
+    "keywords": [
+     "현재상태",
+     "안내원칙",
+     "status",
+     "awareness"
+    ]
+   }
+  ]
+ },
+ "progress-indicators": {
+  "outbound": [],
+  "inbound": [
+   "designing-for-waits-and-interruptions",
+   "empty-state-interface-design",
+   "usability-heuristics-complex-applications",
+   "visibility-system-status"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "얼마나",
+     "기다릴지",
+     "진행률",
+     "progress",
+     "feedback"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "입력반응 · 경청 · 상태신호"
+    ],
+    "keywords": [
+     "입력반응",
+     "경청",
+     "상태신호",
+     "acknowledgement",
+     "feedback"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "입력반응 · 경청 · 상태신호"
+    ],
+    "keywords": [
+     "대기안내",
+     "예상시간",
+     "wait",
+     "estimate"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "입력반응 · 경청 · 상태신호"
+    ],
+    "keywords": [
+     "불안감",
+     "체감대기",
+     "perceived",
+     "duration"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "멈춘화면 · 로딩 · 애니메이션"
+    ],
+    "keywords": [
+     "멈춘화면",
+     "로딩",
+     "애니메이션",
+     "loading",
+     "animation"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "멈춘화면 · 로딩 · 애니메이션",
+     "클릭직후 · 즉시반응 · immediate"
+    ],
+    "keywords": [
+     "클릭직후",
+     "즉시반응",
+     "immediate",
+     "response"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "멈춘화면 · 로딩 · 애니메이션",
+     "지연 · 언제 · 표시할지"
+    ],
+    "keywords": [
+     "지연",
+     "언제",
+     "표시할지",
+     "waiting",
+     "threshold"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "멈춘화면 · 로딩 · 애니메이션",
+     "짧은대기 · 빙글빙글 · spinner"
+    ],
+    "keywords": [
+     "짧은대기",
+     "빙글빙글",
+     "spinner",
+     "loop"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 2,
+    "path": [
+     "멈춘화면 · 로딩 · 애니메이션",
+     "짧은대기 · 빙글빙글 · spinner"
+    ],
+    "keywords": [
+     "처리내용",
+     "반복표시",
+     "loading",
+     "message"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "멈춘화면 · 로딩 · 애니메이션",
+     "긴대기 · 완료비율 · 남은시간"
+    ],
+    "keywords": [
+     "긴대기",
+     "완료비율",
+     "남은시간",
+     "percent",
+     "done"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "멈춘화면 · 로딩 · 애니메이션",
+     "긴대기 · 완료비율 · 남은시간"
+    ],
+    "keywords": [
+     "완료예측",
+     "부정확",
+     "속도변화",
+     "progress",
+     "accuracy"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "멈춘화면 · 로딩 · 애니메이션",
+     "멈춘것같은 · 정적표시 · static"
+    ],
+    "keywords": [
+     "멈춘것같은",
+     "정적표시",
+     "static",
+     "indicator"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "멈춘화면 · 로딩 · 애니메이션",
+     "중복클릭 · 경고 · 재제출"
+    ],
+    "keywords": [
+     "중복클릭",
+     "경고",
+     "재제출",
+     "duplicate",
+     "submission"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 1,
+    "path": [
+     "어린이 · 게임 · 대기"
+    ],
+    "keywords": [
+     "어린이",
+     "게임",
+     "대기",
+     "children",
+     "games"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 1,
+    "path": [
+     "반응없음 · 대기불안 · progress"
+    ],
+    "keywords": [
+     "반응없음",
+     "대기불안",
+     "progress",
+     "reassurance"
+    ]
+   }
+  ]
+ },
+ "response-times-3-important-limits": {
+  "outbound": [
+   "direct-manipulation"
+  ],
+  "inbound": [
+   "designing-for-waits-and-interruptions",
+   "usability-heuristics-complex-applications",
+   "visibility-system-status"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "응답속도",
+     "지각한계",
+     "response",
+     "thresholds"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "즉각성",
+     "흐름단절",
+     "주의전환",
+     "latency",
+     "interruption"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "전체량모름",
+     "작업중",
+     "표시",
+     "unknown",
+     "duration"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "웹앱 · 응답기준 · 체감속도"
+    ],
+    "keywords": [
+     "웹앱",
+     "응답기준",
+     "체감속도",
+     "web",
+     "latency"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "웹앱 · 응답기준 · 체감속도"
+    ],
+    "keywords": [
+     "1초",
+     "10초",
+     "집중유지",
+     "attention",
+     "limit"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "웹앱 · 응답기준 · 체감속도",
+     "속도 · 연구근거 · timing"
+    ],
+    "keywords": [
+     "속도",
+     "연구근거",
+     "timing",
+     "references"
+    ]
+   }
+  ]
+ },
+ "designing-for-waits-and-interruptions": {
+  "outbound": [
+   "complex-application-design-framework",
+   "minimize-cognitive-load",
+   "modal-nonmodal-dialog",
+   "progress-indicators",
+   "response-times-3-important-limits",
+   "visibility-system-status",
+   "working-memory-external-memory"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "전문도구",
+     "장시간대기",
+     "중단",
+     "long",
+     "waits"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "처리량 · 남은단계 · 예상시간"
+    ],
+    "keywords": [
+     "처리량",
+     "남은단계",
+     "예상시간",
+     "remaining",
+     "steps"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "처리량 · 남은단계 · 예상시간"
+    ],
+    "keywords": [
+     "멈춤불안",
+     "진행표시",
+     "progress",
+     "uncertainty"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "자리비움 · 완료알림 · 대상식별"
+    ],
+    "keywords": [
+     "자리비움",
+     "완료알림",
+     "대상식별",
+     "contextual",
+     "notification"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "자리비움 · 완료알림 · 대상식별"
+    ],
+    "keywords": [
+     "성공창",
+     "후속행동",
+     "completion",
+     "details"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "자리비움 · 완료알림 · 대상식별"
+    ],
+    "keywords": [
+     "작업맥락",
+     "메모",
+     "복귀",
+     "resume",
+     "context"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "이전결과 · 이력찾기 · history"
+    ],
+    "keywords": [
+     "이전결과",
+     "이력찾기",
+     "history",
+     "retrieval"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "이전결과 · 이력찾기 · history"
+    ],
+    "keywords": [
+     "정보대조",
+     "과거상태",
+     "history",
+     "comparison"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "동시작업 · 백그라운드처리 · background"
+    ],
+    "keywords": [
+     "동시작업",
+     "백그라운드처리",
+     "background",
+     "processing"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "중단복구 · 기다림 · 업무연속성"
+    ],
+    "keywords": [
+     "중단복구",
+     "기다림",
+     "업무연속성",
+     "interruption",
+     "recovery"
+    ]
+   }
+  ]
+ },
+ "serial-task-switching": {
+  "outbound": [
+   "breadcrumbs",
+   "confirmation-dialog",
+   "error-message-guidelines",
+   "interaction-cost-definition",
+   "microcontent-how-to-write-headlines-page-titles-and-subject-lines",
+   "minimize-cognitive-load",
+   "slips",
+   "ui-copy",
+   "ui-elements-glossary",
+   "user-control-and-freedom",
+   "working-memory-external-memory"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "잦은전환",
+     "주의분산",
+     "task",
+     "switching"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "멀티태스킹 · 착각 · multitasking"
+    ],
+    "keywords": [
+     "멀티태스킹",
+     "착각",
+     "multitasking",
+     "myth"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "전환비용 · 업무영향 · switching"
+    ],
+    "keywords": [
+     "전환비용",
+     "업무영향",
+     "switching",
+     "cost"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "전환비용 · 업무영향 · switching",
+     "전환실수 · 누락 · switching"
+    ],
+    "keywords": [
+     "전환실수",
+     "누락",
+     "switching",
+     "errors"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "전환비용 · 업무영향 · switching",
+     "생산성저하 · 집중력 · productivity"
+    ],
+    "keywords": [
+     "생산성저하",
+     "집중력",
+     "productivity",
+     "loss"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "전환비용 · 업무영향 · switching",
+     "인지피로 · 스트레스 · attention"
+    ],
+    "keywords": [
+     "인지피로",
+     "스트레스",
+     "attention",
+     "stress"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "동시업무 · 지원패턴 · interface"
+    ],
+    "keywords": [
+     "동시업무",
+     "지원패턴",
+     "interface",
+     "patterns"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "동시업무 · 지원패턴 · interface",
+     "복수보기 · 자료참조 · multiple"
+    ],
+    "keywords": [
+     "복수보기",
+     "자료참조",
+     "multiple",
+     "views"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 3,
+    "path": [
+     "동시업무 · 지원패턴 · interface",
+     "복수보기 · 자료참조 · multiple",
+     "분할화면 · 나란히보기 · split"
+    ],
+    "keywords": [
+     "분할화면",
+     "나란히보기",
+     "split",
+     "screen"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 3,
+    "path": [
+     "동시업무 · 지원패턴 · interface",
+     "복수보기 · 자료참조 · multiple",
+     "작은영상 · 겹쳐보기 · picture"
+    ],
+    "keywords": [
+     "작은영상",
+     "겹쳐보기",
+     "picture",
+     "in"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "동시업무 · 지원패턴 · interface",
+     "비동기 · 실행 · 동시진행"
+    ],
+    "keywords": [
+     "비동기",
+     "실행",
+     "동시진행",
+     "concurrent",
+     "tasks"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "동시업무 · 지원패턴 · interface",
+     "알림차단 · 방해거부 · interruptions"
+    ],
+    "keywords": [
+     "알림차단",
+     "방해거부",
+     "interruptions",
+     "focus"
+    ]
+   },
+   {
+    "section": 13,
+    "level": 2,
+    "path": [
+     "동시업무 · 지원패턴 · interface",
+     "메모보조 · 놓친정보 · note"
+    ],
+    "keywords": [
+     "메모보조",
+     "놓친정보",
+     "note",
+     "taking"
+    ]
+   },
+   {
+    "section": 14,
+    "level": 1,
+    "path": [
+     "업무전환 · 지원원칙 · switching"
+    ],
+    "keywords": [
+     "업무전환",
+     "지원원칙",
+     "switching",
+     "guidelines"
+    ]
+   },
+   {
+    "section": 15,
+    "level": 2,
+    "path": [
+     "업무전환 · 지원원칙 · switching",
+     "작업공간 · 재배치 · workspace"
+    ],
+    "keywords": [
+     "작업공간",
+     "재배치",
+     "workspace",
+     "arrangement"
+    ]
+   },
+   {
+    "section": 16,
+    "level": 2,
+    "path": [
+     "업무전환 · 지원원칙 · switching",
+     "복귀후 · 위치찾기 · orientation"
+    ],
+    "keywords": [
+     "복귀후",
+     "위치찾기",
+     "orientation",
+     "context"
+    ]
+   },
+   {
+    "section": 17,
+    "level": 2,
+    "path": [
+     "업무전환 · 지원원칙 · switching",
+     "기다리며 · 다른작업 · parallel"
+    ],
+    "keywords": [
+     "기다리며",
+     "다른작업",
+     "parallel",
+     "processing"
+    ]
+   },
+   {
+    "section": 18,
+    "level": 2,
+    "path": [
+     "업무전환 · 지원원칙 · switching",
+     "전환오류 · 예방 · 복구"
+    ],
+    "keywords": [
+     "전환오류",
+     "예방",
+     "복구",
+     "error",
+     "recovery"
+    ]
+   },
+   {
+    "section": 19,
+    "level": 2,
+    "path": [
+     "업무전환 · 지원원칙 · switching",
+     "주의전환 · 불가피한중단 · attention"
+    ],
+    "keywords": [
+     "주의전환",
+     "불가피한중단",
+     "attention",
+     "shifts"
+    ]
+   },
+   {
+    "section": 20,
+    "level": 2,
+    "path": [
+     "업무전환 · 지원원칙 · switching",
+     "멀티태스킹 · 연구출처 · multitasking"
+    ],
+    "keywords": [
+     "멀티태스킹",
+     "연구출처",
+     "multitasking",
+     "research"
+    ]
+   }
+  ]
+ },
+ "indicators-validations-notifications": {
+  "outbound": [],
+  "inbound": [
+   "consistency-and-standards",
+   "empty-state-interface-design",
+   "two-ux-gulfs-evaluation-execution",
+   "user-mistakes",
+   "visibility-system-status"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "시스템 상태",
+     "피드백",
+     "상태 가시성",
+     "system status",
+     "feedback",
+     "usability heuristic"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "정보 유형 · 긴급도 · 사용자 조치"
+    ],
+    "keywords": [
+     "정보 유형",
+     "긴급도",
+     "사용자 조치",
+     "validation",
+     "notification",
+     "status indicator"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "인디케이터 · indicator · 시각적 단서"
+    ],
+    "keywords": [
+     "인디케이터",
+     "indicator",
+     "시각적 단서",
+     "visual cue",
+     "굵은 글씨",
+     "icon"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "인디케이터 · indicator · 시각적 단서"
+    ],
+    "keywords": [
+     "상태표시",
+     "인디케이터",
+     "배지남발",
+     "시각적소음",
+     "화면혼잡",
+     "status-indicator",
+     "badge-overload",
+     "visual-noise",
+     "clutter",
+     "distraction"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "유효성검사 · 필수항목누락 · 오류문구"
+    ],
+    "keywords": [
+     "유효성검사",
+     "필수항목누락",
+     "오류문구",
+     "수정안내",
+     "입력검증",
+     "form-validation",
+     "required-field",
+     "error-message",
+     "inline-error",
+     "recovery-guidance"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "알림 · notification · 조치 필요"
+    ],
+    "keywords": [
+     "알림",
+     "notification",
+     "조치 필요",
+     "action-required",
+     "모달 팝업",
+     "modal popup"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "알림 · notification · 조치 필요"
+    ],
+    "keywords": [
+     "수동알림",
+     "알림놓침",
+     "비모달팝오버",
+     "배지알림",
+     "중요공지",
+     "passive-notification",
+     "missed-alert",
+     "nonmodal-popover",
+     "badge-notification",
+     "critical-information"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "알림 · notification · 조치 필요"
+    ],
+    "keywords": [
+     "장바구니 피드백",
+     "add to cart",
+     "알림 맥락",
+     "notification context",
+     "배지",
+     "badge"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "알림 · notification · 조치 필요"
+    ],
+    "keywords": [
+     "알림 배지",
+     "indicator badge",
+     "경고 아이콘",
+     "warning icon",
+     "알림 위치",
+     "notification placement"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "토스트메시지 · 자동사라짐 · 로딩실패"
+    ],
+    "keywords": [
+     "토스트메시지",
+     "자동사라짐",
+     "로딩실패",
+     "스낵바",
+     "오류알림",
+     "toast-message",
+     "auto-dismiss",
+     "snackbar",
+     "loading-failure",
+     "error-visibility"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "인디케이터 · indicator · 유효성 검사"
+    ],
+    "keywords": [
+     "인디케이터",
+     "indicator",
+     "유효성 검사",
+     "validation",
+     "알림",
+     "notification"
+    ]
+   }
+  ]
+ },
+ "visual-hierarchy-ux-definition": {
+  "outbound": [
+   "banner-blindness-old-and-new-findings",
+   "common-region",
+   "form-design-white-space",
+   "gestalt-proximity"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "시선유도",
+     "우선순위",
+     "visual",
+     "hierarchy"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "강조색 · 대비 · 주목"
+    ],
+    "keywords": [
+     "강조색",
+     "대비",
+     "주목",
+     "color",
+     "contrast"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "강조색 · 대비 · 주목"
+    ],
+    "keywords": [
+     "색단계",
+     "과다강조",
+     "contrast",
+     "variation"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "글자크기 · 크기차이 · relative"
+    ],
+    "keywords": [
+     "글자크기",
+     "크기차이",
+     "relative",
+     "scale"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "근접성 · 공통영역 · 묶음"
+    ],
+    "keywords": [
+     "근접성",
+     "공통영역",
+     "묶음",
+     "grouping",
+     "proximity"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "근접성 · 공통영역 · 묶음"
+    ],
+    "keywords": [
+     "여백",
+     "강조",
+     "간격",
+     "negative",
+     "space"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "눈가늘게 · 흐리게 · 점검"
+    ],
+    "keywords": [
+     "눈가늘게",
+     "흐리게",
+     "점검",
+     "squint",
+     "test"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "중요도 · 배치순서 · content"
+    ],
+    "keywords": [
+     "중요도",
+     "배치순서",
+     "content",
+     "priorities"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 2,
+    "path": [
+     "중요도 · 배치순서 · content",
+     "시각디자인 · 참고문헌 · design"
+    ],
+    "keywords": [
+     "시각디자인",
+     "참고문헌",
+     "design",
+     "references"
+    ]
+   }
+  ]
+ },
+ "gestalt-proximity": {
+  "outbound": [
+   "chunking",
+   "closeness-of-actions-and-objects-gui",
+   "common-region",
+   "eyetracking-tasks-efficient-scanning",
+   "form-design-white-space",
+   "text-over-images",
+   "tunnel-vision-and-selective-attention"
+  ],
+  "inbound": [
+   "error-message-guidelines",
+   "proximity-consequential-options",
+   "visual-hierarchy-ux-definition"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "근접성",
+     "관계인식",
+     "gestalt",
+     "proximity"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "여백",
+     "간격",
+     "분리",
+     "whitespace",
+     "grouping"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "문단",
+     "제목",
+     "묶음",
+     "text",
+     "groups"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "링크",
+     "버튼",
+     "못찾음",
+     "missed",
+     "controls"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "사용법",
+     "단서",
+     "멀리떨어짐",
+     "detached",
+     "instructions"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "반응형 · 간격변경 · responsive"
+    ],
+    "keywords": [
+     "반응형",
+     "간격변경",
+     "responsive",
+     "spacing"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "관련요소 · 가까이배치 · visual"
+    ],
+    "keywords": [
+     "관련요소",
+     "가까이배치",
+     "visual",
+     "grouping"
+    ]
+   }
+  ]
+ },
+ "f-shaped-pattern-reading-web-content": {
+  "outbound": [
+   "blah-blah-text-keep-cut-or-kill",
+   "condense-mobile-content",
+   "eyetracking-tasks-efficient-scanning",
+   "f-shaped-pattern-reading-web-content-discovered",
+   "first-2-words-a-signal-for-scanning",
+   "fresh-start-effect",
+   "guidelines-for-visualizing-links",
+   "headings-pickup-lines",
+   "how-users-read-on-the-web",
+   "information-scent",
+   "interaction-cost-definition",
+   "layer-cake-pattern-scanning",
+   "layout-vs-content",
+   "link-promise",
+   "multi-tab-page-parking",
+   "presenting-bulleted-lists",
+   "responsive-web-design-definition",
+   "text-scanning-patterns-eyetracking",
+   "usability-guidelines-change",
+   "web-writing-show-numbers-as-numerals",
+   "website-reading",
+   "writing-links"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "훑어읽기",
+     "시선추적",
+     "scanning",
+     "eyetracking"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "읽기패턴 · 오해 · 연구배경"
+    ],
+    "keywords": [
+     "읽기패턴",
+     "오해",
+     "연구배경",
+     "reading",
+     "research"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "가로읽기 · 왼쪽훑기 · F"
+    ],
+    "keywords": [
+     "가로읽기",
+     "왼쪽훑기",
+     "F",
+     "pattern"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "가로읽기 · 왼쪽훑기 · F"
+    ],
+    "keywords": [
+     "모바일",
+     "시선분포",
+     "mobile",
+     "scanning"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "가로읽기 · 왼쪽훑기 · F"
+    ],
+    "keywords": [
+     "오른쪽언어",
+     "방향반전",
+     "RTL",
+     "scanning"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "다른시선패턴 · 선택읽기 · scanning"
+    ],
+    "keywords": [
+     "다른시선패턴",
+     "선택읽기",
+     "scanning",
+     "alternatives"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "빽빽한본문 · 읽기동기 · scanning"
+    ],
+    "keywords": [
+     "빽빽한본문",
+     "읽기동기",
+     "scanning",
+     "causes"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "빽빽한본문 · 읽기동기 · scanning"
+    ],
+    "keywords": [
+     "지루함",
+     "건너뛰기",
+     "disengagement",
+     "skipping"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "중요정보 · 놓침 · missed"
+    ],
+    "keywords": [
+     "중요정보",
+     "놓침",
+     "missed",
+     "information"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "중요정보 · 놓침 · missed"
+    ],
+    "keywords": [
+     "배치오해",
+     "강조누락",
+     "content",
+     "loss"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 1,
+    "path": [
+     "핵심어 · 앞배치 · 소제목"
+    ],
+    "keywords": [
+     "핵심어",
+     "앞배치",
+     "소제목",
+     "frontloading",
+     "headings"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 1,
+    "path": [
+     "읽는목적 · 동기 · 목표"
+    ],
+    "keywords": [
+     "읽는목적",
+     "동기",
+     "목표",
+     "reading",
+     "goals"
+    ]
+   }
+  ]
+ },
+ "flat-design": {
+  "outbound": [
+   "banner-blindness-old-and-new-findings",
+   "characteristics-minimalism",
+   "flat-design-best-practices",
+   "flat-design-long-exposure",
+   "guidelines-for-visualizing-links"
+  ],
+  "inbound": [
+   "direct-manipulation",
+   "ten-usability-heuristics",
+   "two-ux-gulfs-evaluation-execution"
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "평면디자인",
+     "클릭가능성",
+     "flat",
+     "design"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "입체감 · 모방 · 차이"
+    ],
+    "keywords": [
+     "입체감",
+     "모방",
+     "차이",
+     "style",
+     "distinctions"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 2,
+    "path": [
+     "입체감 · 모방 · 차이",
+     "그림자 · 깊이 · depth"
+    ],
+    "keywords": [
+     "그림자",
+     "깊이",
+     "depth",
+     "effects"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "입체감 · 모방 · 차이",
+     "실물유추 · 관습 · skeuomorphic"
+    ],
+    "keywords": [
+     "실물유추",
+     "관습",
+     "skeuomorphic",
+     "design"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "입체감 · 모방 · 차이",
+     "사실적재질 · 모사 · realistic"
+    ],
+    "keywords": [
+     "사실적재질",
+     "모사",
+     "realistic",
+     "texture"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "평면화 · 기원 · Metro"
+    ],
+    "keywords": [
+     "평면화",
+     "기원",
+     "Metro",
+     "origins"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "누를곳 · 발견실패 · weak"
+    ],
+    "keywords": [
+     "누를곳",
+     "발견실패",
+     "weak",
+     "signifiers"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "누를곳 · 발견실패 · weak"
+    ],
+    "keywords": [
+     "홈페이지",
+     "링크혼동",
+     "clickable",
+     "affordance"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 1,
+    "path": [
+     "시각단서 · 복원 · subtle"
+    ],
+    "keywords": [
+     "시각단서",
+     "복원",
+     "subtle",
+     "depth"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 1,
+    "path": [
+     "시각단서 · 복원 · subtle"
+    ],
+    "keywords": [
+     "입체효과",
+     "절충",
+     "flat",
+     "evolution"
+    ]
+   }
+  ]
+ },
+ "ai-paradigm": {
+  "outbound": [
+   "chatgpt-productivity",
+   "direct-manipulation",
+   "machine-learning-ux",
+   "noncommand",
+   "ten-usability-heuristics"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "인공지능",
+     "상호작용패러다임",
+     "AI",
+     "interface"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 2,
+    "path": [
+     "일괄처리 · 실행대기 · batch",
+     "일괄처리 · 실행대기 · batch"
+    ],
+    "keywords": [
+     "일괄처리",
+     "실행대기",
+     "batch",
+     "processing"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 2,
+    "path": [
+     "일괄처리 · 실행대기 · batch",
+     "명령기반 · 절차지시 · command"
+    ],
+    "keywords": [
+     "명령기반",
+     "절차지시",
+     "command",
+     "interaction"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 2,
+    "path": [
+     "일괄처리 · 실행대기 · batch",
+     "명령기반 · 절차지시 · command"
+    ],
+    "keywords": [
+     "그래픽",
+     "조작",
+     "명령선택",
+     "graphical",
+     "commands"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 2,
+    "path": [
+     "원하는결과 · 의도명시 · intent",
+     "원하는결과 · 의도명시 · intent"
+    ],
+    "keywords": [
+     "원하는결과",
+     "의도명시",
+     "intent",
+     "specification"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 2,
+    "path": [
+     "원하는결과 · 의도명시 · intent",
+     "원하는결과 · 의도명시 · intent"
+    ],
+    "keywords": [
+     "생성형",
+     "지시문",
+     "결과중심",
+     "AI",
+     "prompting"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 2,
+    "path": [
+     "원하는결과 · 의도명시 · intent",
+     "원하는결과 · 의도명시 · intent"
+    ],
+    "keywords": [
+     "사용자의도",
+     "모호한명령",
+     "inferred",
+     "intent"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 2,
+    "path": [
+     "원하는결과 · 의도명시 · intent",
+     "원하는결과 · 의도명시 · intent"
+    ],
+    "keywords": [
+     "클릭과",
+     "프롬프트",
+     "조작차이",
+     "hybrid",
+     "interaction"
+    ]
+   }
+  ]
+ },
+ "ai-chatbots-discourage-error-checking": {
+  "outbound": [
+   "ai-hallucinations",
+   "halo-effect",
+   "mental-models",
+   "return-ux-generalist"
+  ],
+  "inbound": [],
+  "sections": [
+   {
+    "section": 1,
+    "level": 0,
+    "path": [],
+    "keywords": [
+     "환각",
+     "검증포기",
+     "AI",
+     "hallucinations"
+    ]
+   },
+   {
+    "section": 2,
+    "level": 1,
+    "path": [
+     "답변 · 진위확인 · 어려움"
+    ],
+    "keywords": [
+     "답변",
+     "진위확인",
+     "어려움",
+     "verification",
+     "difficulty"
+    ]
+   },
+   {
+    "section": 3,
+    "level": 1,
+    "path": [
+     "오류줄이기 · 검토비용 · interaction"
+    ],
+    "keywords": [
+     "오류줄이기",
+     "검토비용",
+     "interaction",
+     "cost"
+    ]
+   },
+   {
+    "section": 4,
+    "level": 1,
+    "path": [
+     "오류줄이기 · 검토비용 · interaction"
+    ],
+    "keywords": [
+     "단계생략",
+     "확인부담",
+     "skipped",
+     "checks"
+    ]
+   },
+   {
+    "section": 5,
+    "level": 1,
+    "path": [
+     "단정적어조 · 권위편향 · authority"
+    ],
+    "keywords": [
+     "단정적어조",
+     "권위편향",
+     "authority",
+     "cues"
+    ]
+   },
+   {
+    "section": 6,
+    "level": 1,
+    "path": [
+     "전문지식 · 부족 · 오류탐지"
+    ],
+    "keywords": [
+     "전문지식",
+     "부족",
+     "오류탐지",
+     "expertise",
+     "gaps"
+    ]
+   },
+   {
+    "section": 7,
+    "level": 1,
+    "path": [
+     "완성본 · 검토어려움 · finished"
+    ],
+    "keywords": [
+     "완성본",
+     "검토어려움",
+     "finished",
+     "output"
+    ]
+   },
+   {
+    "section": 8,
+    "level": 1,
+    "path": [
+     "검증가능한 · 설계 · checkable"
+    ],
+    "keywords": [
+     "검증가능한",
+     "설계",
+     "checkable",
+     "AI"
+    ]
+   },
+   {
+    "section": 9,
+    "level": 2,
+    "path": [
+     "검증가능한 · 설계 · checkable",
+     "비판적사고 · 후속질문 · followup"
+    ],
+    "keywords": [
+     "비판적사고",
+     "후속질문",
+     "followup",
+     "prompts"
+    ]
+   },
+   {
+    "section": 10,
+    "level": 2,
+    "path": [
+     "검증가능한 · 설계 · checkable",
+     "출처원문 · 강조 · 대조"
+    ],
+    "keywords": [
+     "출처원문",
+     "강조",
+     "대조",
+     "source",
+     "highlighting"
+    ]
+   },
+   {
+    "section": 11,
+    "level": 2,
+    "path": [
+     "검증가능한 · 설계 · checkable",
+     "추가설명 · 되묻기 · clarification"
+    ],
+    "keywords": [
+     "추가설명",
+     "되묻기",
+     "clarification",
+     "questions"
+    ]
+   },
+   {
+    "section": 12,
+    "level": 2,
+    "path": [
+     "검증가능한 · 설계 · checkable",
+     "생성오류 · 참고연구 · verification"
+    ],
+    "keywords": [
+     "생성오류",
+     "참고연구",
+     "verification",
+     "references"
+    ]
+   }
+  ]
+ }
+}
