@@ -23,6 +23,7 @@ REVISION = "ab4d88adee8bd90a9435da5cc3c44088d9e9faa1"
 DIMENSION = 2048
 PREFIXES = {"query": "query: ", "passage": "passage: "}
 MAX_TOKENS = 32768
+WEAK = 0.4  # similar에만 쓰는 참고 기준. 근거는 references/vectors.md
 SPEC = {
     "format": "ux-critic-vectors/1",
     "model": MODEL,
@@ -166,12 +167,13 @@ def embed_query(folder, text):
     return [x / length for x in values]
 
 
-def show(results, limit):
+def show(results, limit, weak=None):
     entries = {e["id"]: e for e in catalog.load()["entries"]}
     for score, (slug, section, paragraph) in results[:limit]:
         entry = entries[slug]
         place = f"구간 {section}" + (f", 문단 {paragraph}" if paragraph else "")
-        print(f"{score:.4f}  {slug}  ({place})\n  {entry['title']}\n  {entry['url']}")
+        note = "  관련이 약할 수 있음" if weak is not None and score < weak else ""
+        print(f"{score:.4f}  {slug}  ({place}){note}\n  {entry['title']}\n  {entry['url']}")
     print("유사도는 탐색 단서입니다. 원문을 열어 확인하기 전에는 인용하지 마세요.")
 
 
@@ -208,7 +210,7 @@ def main(argv=None):
             sections = sum(row[2] == 0 for row in rows)
             print(f"벡터 {len(rows)}개(구간 {sections}, 문단 {len(rows) - sections}), 문헌 {len({r[0] for r in rows})}편, 문제 없음")
         elif args.command == "similar":
-            show(similar(rows, vectors, args.id, args.section), args.limit)
+            show(similar(rows, vectors, args.id, args.section), args.limit, WEAK)
         else:
             show(rank(rows, vectors, embed_query(args.model_dir, args.query)), args.limit)
     except (Problem, OSError) as error:

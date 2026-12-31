@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- measure.js 확인용 가상 화면. 결함을 일부러 넣었다. 기대값은 references/live.md에 있다. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>측정 확인용 화면</title>
+<style>
+body { margin: 0; font: 16px/1.6 sans-serif; }
+.tiny { position: absolute; width: 16px; height: 16px; padding: 0; border: 0; }
+.big { position: absolute; left: 20px; top: 20px; width: 100px; height: 40px; }
+p { position: absolute; top: 200px; left: 20px; margin: 0; }
+.clip { position: absolute; top: 260px; left: 20px; width: 100px; overflow: hidden; white-space: nowrap; }
+</style>
+</head>
+<body>
+<button class="big">충분한 버튼</button>
+<button class="tiny" style="left:20px;top:100px">가</button>
+<button class="tiny" style="left:38px;top:100px">나</button>
+<button class="tiny" style="left:300px;top:100px">다</button>
+<button class="tiny" style="left:400px;top:100px" hidden>숨김</button>
+<p>문장 안에 있는 <a href="#x">링</a> 하나와 각주<sup><a href="#y">1</a></sup>입니다.</p>
+<span style="position:absolute;top:0;width:1px;height:1px;overflow:hidden;white-space:nowrap">화면 읽기용 글</span>
+<div style="position:absolute;top:400px;left:1200px;width:200px;height:20px">화면 밖으로 넘친 상자</div>
+<div class="clip">상자보다 긴 문장이라서 끝까지 보이지 않습니다.</div>
+<span id="same"></span><span id="same"></span>
+<input aria-labelledby="none" style="position:absolute;top:320px;left:20px;width:200px;height:40px">
+</body>
+</html>
